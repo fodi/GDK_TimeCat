@@ -251,7 +251,7 @@
 					}
 				],
 				"sid": 244747864298272,
-				"name": "1",
+				"name": "Red",
 				"isLooping": true,
 				"isPingPong": false,
 				"repeatCount": 1,
@@ -500,7 +500,7 @@
 					}
 				],
 				"sid": 346965783759832,
-				"name": "2",
+				"name": "Green",
 				"isLooping": true,
 				"isPingPong": false,
 				"repeatCount": 1,
@@ -749,7 +749,7 @@
 					}
 				],
 				"sid": 537372407888483,
-				"name": "3",
+				"name": "Yellow",
 				"isLooping": true,
 				"isPingPong": false,
 				"repeatCount": 1,
@@ -998,7 +998,7 @@
 					}
 				],
 				"sid": 814944597097804,
-				"name": "4",
+				"name": "Purple",
 				"isLooping": true,
 				"isPingPong": false,
 				"repeatCount": 1,

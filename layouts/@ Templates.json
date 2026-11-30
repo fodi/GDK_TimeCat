@@ -208,8 +208,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 358,
-						"y": 270,
+						"x": 178,
+						"y": 216,
 						"width": 64,
 						"height": 64,
 						"originX": 0.5,
@@ -279,8 +279,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 358,
-						"y": 270,
+						"x": 178,
+						"y": 216,
 						"width": 56,
 						"height": 56,
 						"originX": 0.5,
@@ -467,7 +467,7 @@
 									"a": true,
 									"o": false,
 									"v": false,
-									"d": true,
+									"d": false,
 									"sm": "normal"
 								}
 							}
@@ -769,7 +769,7 @@
 					"locked": false,
 					"world": {
 						"x": 32,
-						"y": 192,
+						"y": 152,
 						"width": 32,
 						"height": 32,
 						"originX": 0.5,
@@ -1488,8 +1488,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 160,
-						"y": 294,
+						"x": 460,
+						"y": 428,
 						"width": 100,
 						"height": 100,
 						"originX": 0,
@@ -1906,8 +1906,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 480,
-						"y": 512,
+						"x": 72,
+						"y": 222,
 						"width": 64,
 						"height": 64,
 						"originX": 0.5,
@@ -1954,7 +1954,7 @@
 					"locked": false,
 					"world": {
 						"x": 64,
-						"y": 184,
+						"y": 144,
 						"width": 16,
 						"height": 16,
 						"originX": 0,
@@ -2001,7 +2001,7 @@
 					"locked": false,
 					"world": {
 						"x": 104,
-						"y": 192,
+						"y": 152,
 						"width": 16,
 						"height": 16,
 						"originX": 0.5,
@@ -2196,10 +2196,335 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 468,
-						"y": 196,
+						"x": 282,
+						"y": 170,
 						"width": 8,
 						"height": 8,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "txCannonDead_Right",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Dead",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 41,
+					"sid": 801372077212985,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 41,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": false,
+							"w": false,
+							"h": false,
+							"a": false,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 801372077212985,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 348,
+						"y": 226,
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "txCannonDead_Left",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Dead",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 55,
+					"sid": 557619077876202,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 55,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": false,
+							"w": false,
+							"h": false,
+							"a": false,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 557619077876202,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 436,
+						"y": 224,
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "txCannonDead_Top",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Dead",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 85,
+					"sid": 324131591874763,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 85,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": false,
+							"w": false,
+							"h": false,
+							"a": false,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 324131591874763,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 532,
+						"y": 220,
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "txCannonDead_Bottom",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Dead",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 86,
+					"sid": 176311984401305,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 86,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": false,
+							"w": false,
+							"h": false,
+							"a": false,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 176311984401305,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 372,
+						"y": 308,
+						"width": 64,
+						"height": 64,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "txCannonDead_Front",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Dead",
+						"initial-frame": 0,
+						"enable-collisions": false,
+						"live-preview": false
+					},
+					"uid": 87,
+					"sid": 258055510818262,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 87,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": false,
+							"w": false,
+							"h": false,
+							"a": false,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 258055510818262,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 476,
+						"y": 308,
+						"width": 64,
+						"height": 64,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -2386,6 +2711,277 @@
 					}
 				},
 				{
+					"type": "Particles",
+					"properties": {
+						"rate": 70,
+						"spray-cone": 360,
+						"type": "one-shot",
+						"object": -1,
+						"initially-visible": true,
+						"live-preview": false,
+						"speed": 200,
+						"size": 2,
+						"opacity": 100,
+						"grow-rate": 0,
+						"x-randomiser": 0,
+						"y-randomiser": 0,
+						"initial-speed-randomiser": 100,
+						"size-randomiser": 2,
+						"grow-rate-randomiser": 0,
+						"acceleration": -100,
+						"gravity": 0,
+						"angle-randomiser": 30,
+						"life-speed-randomiser": 800,
+						"opacity-randomiser": 0,
+						"destroy-mode": "fade-to-invisible",
+						"timeout": 0.7
+					},
+					"uid": 8,
+					"sid": 978051824880542,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {
+						"Timer": {
+							"properties": {}
+						}
+					},
+					"template": {
+						"mode": "template",
+						"templateName": "Projectile_Impact",
+						"sourceTemplateName": "Slow",
+						"replicaHierarchyInSyncWithTemplate": false,
+						"templatePropagateHierarchyChanges": true,
+						"replicaIgnoreTemplateHierarchyChanges": false,
+						"components": [
+							{
+								"id": "plugin",
+								"component": [
+									{
+										"key": "plugin",
+										"state": [
+											[
+												"rate",
+												true
+											],
+											[
+												"spray-cone",
+												true
+											],
+											[
+												"type",
+												true
+											],
+											[
+												"object",
+												true
+											],
+											[
+												"initially-visible",
+												true
+											],
+											[
+												"speed",
+												true
+											],
+											[
+												"size",
+												true
+											],
+											[
+												"opacity",
+												true
+											],
+											[
+												"grow-rate",
+												true
+											],
+											[
+												"x-randomiser",
+												true
+											],
+											[
+												"y-randomiser",
+												true
+											],
+											[
+												"initial-speed-randomiser",
+												true
+											],
+											[
+												"size-randomiser",
+												true
+											],
+											[
+												"grow-rate-randomiser",
+												true
+											],
+											[
+												"acceleration",
+												true
+											],
+											[
+												"gravity",
+												true
+											],
+											[
+												"angle-randomiser",
+												true
+											],
+											[
+												"life-speed-randomiser",
+												true
+											],
+											[
+												"opacity-randomiser",
+												true
+											],
+											[
+												"destroy-mode",
+												true
+											],
+											[
+												"timeout",
+												true
+											]
+										]
+									}
+								]
+							},
+							{
+								"id": "instance-variable",
+								"component": [
+									{
+										"key": "instance-variable",
+										"state": []
+									}
+								]
+							},
+							{
+								"id": "behavior",
+								"component": [
+									{
+										"key": "Timer",
+										"state": []
+									}
+								]
+							},
+							{
+								"id": "effect",
+								"component": []
+							},
+							{
+								"id": "world-instance",
+								"component": [
+									{
+										"key": "world-instance",
+										"state": [
+											[
+												"x",
+												false
+											],
+											[
+												"y",
+												false
+											],
+											[
+												"z",
+												true
+											],
+											[
+												"w",
+												true
+											],
+											[
+												"h",
+												true
+											],
+											[
+												"a",
+												true
+											],
+											[
+												"o",
+												true
+											],
+											[
+												"c",
+												true
+											],
+											[
+												"sx",
+												true
+											],
+											[
+												"sy",
+												true
+											],
+											[
+												"bm",
+												true
+											],
+											[
+												"twpx",
+												true
+											],
+											[
+												"twpy",
+												true
+											],
+											[
+												"twpz",
+												true
+											],
+											[
+												"twpw",
+												true
+											],
+											[
+												"twph",
+												true
+											],
+											[
+												"twpa",
+												true
+											],
+											[
+												"dwp",
+												true
+											],
+											[
+												"ssm",
+												true
+											]
+										]
+									}
+								]
+							}
+						],
+						"replicasUIDs": null
+					},
+					"instanceFolderItem": {
+						"sid": 978051824880542,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 460,
+						"y": 536,
+						"width": 100,
+						"height": 100,
+						"originX": 0,
+						"originY": 0.5,
+						"color": [
+							0.1607843137254902,
+							0.7137254901960784,
+							0.9647058823529412,
+							1
+						],
+						"angle": 0,
+						"zElevation": 19
+					}
+				},
+				{
 					"type": "Projectile_Particles",
 					"properties": {
 						"rate": 20,
@@ -2415,7 +3011,11 @@
 					"sid": 821236109252383,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"Timer": {
+							"properties": {}
+						}
+					},
 					"sceneGraphData": {
 						"parent-uid": 14,
 						"uid": 74,
@@ -2428,7 +3028,7 @@
 							"a": true,
 							"o": false,
 							"v": false,
-							"d": true,
+							"d": false,
 							"sm": "normal"
 						},
 						"preview": {
@@ -2631,7 +3231,7 @@
 					"type": "bbAlert",
 					"properties": {
 						"initially-visible": false,
-						"initial-animation": "1",
+						"initial-animation": "Red",
 						"initial-frame": 0,
 						"enable-collisions": false,
 						"live-preview": false

@@ -185,9 +185,9 @@
 							}
 						},
 						{
-							"id": "destroy",
+							"customAction": "remove",
 							"objectClass": "Projectile",
-							"sid": 862826577280235
+							"sid": 730300607206099
 						}
 					],
 					"sid": 678676251513351
@@ -230,12 +230,129 @@
 							}
 						},
 						{
-							"id": "destroy",
+							"customAction": "remove",
 							"objectClass": "Projectile",
-							"sid": 223990715377594
+							"sid": 918036466347402
 						}
 					],
 					"sid": 978455720021485
+				}
+			]
+		},
+		{
+			"aceType": "action",
+			"aceName": "onImpact",
+			"objectClass": "Projectile",
+			"functionDescription": "",
+			"functionCategory": "",
+			"functionReturnType": "none",
+			"functionCopyPicked": false,
+			"functionIsAsync": false,
+			"functionParameters": [],
+			"eventType": "custom-ace-block",
+			"conditions": [],
+			"actions": [],
+			"sid": 396242496516893,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "pick-children",
+							"objectClass": "Projectile",
+							"sid": 512630037405544,
+							"parameters": {
+								"child": "Projectile_Particles",
+								"which": "own"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "spawn-another-object",
+							"objectClass": "Projectile",
+							"sid": 589086867733110,
+							"parameters": {
+								"object": "Particles",
+								"layer": "Projectile_Particles.LayerName",
+								"image-point": "0",
+								"create-hierarchy": false,
+								"template-name": "TEMPLATE_Particles_Projectile_Impact"
+							}
+						}
+					],
+					"sid": 884114697761929
+				}
+			]
+		},
+		{
+			"aceType": "action",
+			"aceName": "remove",
+			"objectClass": "Projectile",
+			"functionDescription": "",
+			"functionCategory": "",
+			"functionReturnType": "none",
+			"functionCopyPicked": false,
+			"functionIsAsync": false,
+			"functionParameters": [],
+			"eventType": "custom-ace-block",
+			"conditions": [],
+			"actions": [
+				{
+					"customAction": "onImpact",
+					"objectClass": "Projectile",
+					"sid": 961141010923753
+				}
+			],
+			"sid": 171897662150086,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "pick-children",
+							"objectClass": "Projectile",
+							"sid": 489808404838717,
+							"parameters": {
+								"child": "Projectile_Particles",
+								"which": "own"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-rate",
+							"objectClass": "Projectile_Particles",
+							"sid": 556739149191437,
+							"parameters": {
+								"rate": "0"
+							}
+						},
+						{
+							"id": "start-timer",
+							"objectClass": "Projectile_Particles",
+							"sid": 798890708725096,
+							"behaviorType": "Timer",
+							"parameters": {
+								"duration": "Projectile_Particles.Timeout",
+								"type": "once",
+								"tag": "TIMER_Particles_Destroy"
+							}
+						}
+					],
+					"sid": 243485770110285
+				},
+				{
+					"eventType": "block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "destroy",
+							"objectClass": "Projectile",
+							"sid": 705373226908120
+						}
+					],
+					"sid": 860187137465827
 				}
 			]
 		}

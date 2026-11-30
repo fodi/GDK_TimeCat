@@ -1913,7 +1913,7 @@
 			"eventType": "group",
 			"disabled": false,
 			"title": "Player 6",
-			"description": "Arrows + Numpad 0 + Numpad /",
+			"description": "Arrows + Comma / Numpad 0 + Dash / Numpad Slash",
 			"isActiveOnStart": true,
 			"children": [
 				{
@@ -1925,6 +1925,14 @@
 							"sid": 742367360563013,
 							"parameters": {
 								"key": 96
+							}
+						},
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 422475785473305,
+							"parameters": {
+								"key": 189
 							}
 						}
 					],
@@ -1977,6 +1985,14 @@
 									"sid": 766126980253262,
 									"parameters": {
 										"key": 109
+									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 952244292628243,
+									"parameters": {
+										"key": 190
 									}
 								}
 							],

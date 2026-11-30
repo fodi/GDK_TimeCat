@@ -190,7 +190,7 @@
 						{
 							"id": "start-timer",
 							"objectClass": "Particles",
-							"sid": 943035697271903,
+							"sid": 880097196193989,
 							"behaviorType": "Timer",
 							"parameters": {
 								"duration": "Particles.Timeout",
@@ -509,18 +509,26 @@
 					"conditions": [
 						{
 							"id": "on-timer",
-							"objectClass": "Particles",
-							"sid": 772601710296616,
+							"objectClass": "fParticles",
+							"sid": 164194069993795,
 							"behaviorType": "Timer",
 							"parameters": {
 								"tag": "TIMER_Particles_Destroy"
+							}
+						},
+						{
+							"id": "for-each",
+							"objectClass": "System",
+							"sid": 612976011930371,
+							"parameters": {
+								"object": "fParticles"
 							}
 						}
 					],
 					"actions": [
 						{
 							"id": "destroy",
-							"objectClass": "Particles",
+							"objectClass": "fParticles",
 							"sid": 613781782243448
 						}
 					],

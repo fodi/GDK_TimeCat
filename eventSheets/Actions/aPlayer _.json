@@ -308,9 +308,9 @@
 												{
 													"id": "set-animation",
 													"objectClass": "bbAlert",
-													"sid": 746571213471885,
+													"sid": 760015324210968,
 													"parameters": {
-														"animation": "str(Player.playerId)",
+														"animation": "Player.colorName",
 														"from": "beginning"
 													}
 												}
@@ -1687,6 +1687,15 @@
 										"child": "bbAlert",
 										"which": "own"
 									}
+								},
+								{
+									"id": "pick-children",
+									"objectClass": "Player",
+									"sid": 242581623778915,
+									"parameters": {
+										"child": "PlayerAim",
+										"which": "own"
+									}
 								}
 							],
 							"actions": [
@@ -1704,7 +1713,7 @@
 							"children": [
 								{
 									"eventType": "comment",
-									"text": "If player is out of health, kill them:\n- Disable their movement\n- Apply dead effect\n- Drop items (if they carried one)\n- Close tiles (if they had any opened)\n- Update player image (to dead)"
+									"text": "If player is out of health, kill them:\n- Disable their movement\n- Apply dead color effect\n- Drop items carried by player\n- Close tiles opened by player\n- Update player avatar (to dead)\n- Destroy aim helper"
 								},
 								{
 									"eventType": "block",
@@ -1721,6 +1730,24 @@
 										}
 									],
 									"actions": [
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Player",
+											"sid": 305648045789447,
+											"parameters": {
+												"instance-variable": "isDead",
+												"value": "YES"
+											}
+										},
+										{
+											"id": "log",
+											"objectClass": "Browser",
+											"sid": 483864799009094,
+											"parameters": {
+												"type": "log",
+												"message": "Player.colorName & \" player is dead.\""
+											}
+										},
 										{
 											"callFunction": "playSoundAt",
 											"sid": 530679357469480,
@@ -1739,30 +1766,12 @@
 											"behaviorType": "Timer"
 										},
 										{
-											"id": "log",
-											"objectClass": "Browser",
-											"sid": 834805240858095,
-											"parameters": {
-												"type": "log",
-												"message": "Player.colorName & \" player is dead.\""
-											}
-										},
-										{
 											"id": "set-enabled",
 											"objectClass": "Player",
 											"sid": 845111888001132,
 											"behaviorType": "8Direction",
 											"parameters": {
 												"state": "disabled"
-											}
-										},
-										{
-											"id": "set-instvar-value",
-											"objectClass": "Player",
-											"sid": 214092696534898,
-											"parameters": {
-												"instance-variable": "isDead",
-												"value": "YES"
 											}
 										},
 										{
@@ -1785,7 +1794,7 @@
 											"sid": 945526641401043,
 											"behaviorType": "Tween",
 											"parameters": {
-												"tags": "TWEEN_bbPlayer_Dead_Color",
+												"tags": "TWEEN_bbPlayer_Color_Dead",
 												"start-value": "100",
 												"end-value": "300",
 												"time": "2",
@@ -1800,6 +1809,11 @@
 											"id": "stop-animation",
 											"objectClass": "bbAlert",
 											"sid": 943845645869848
+										},
+										{
+											"id": "destroy",
+											"objectClass": "PlayerAim",
+											"sid": 306028755707723
 										},
 										{
 											"customAction": "endStatus",
@@ -3691,13 +3705,13 @@
 								{
 									"id": "spawn-another-object",
 									"objectClass": "Player",
-									"sid": 437607778990813,
+									"sid": 364236254922444,
 									"parameters": {
 										"object": "Particles",
 										"layer": "LAYER_Billboards",
 										"image-point": "0",
 										"create-hierarchy": false,
-										"template-name": "ITEM_Slow"
+										"template-name": "TEMPLATE_Particles_Slow"
 									}
 								},
 								{
@@ -3895,7 +3909,7 @@
 										{
 											"id": "start-timer",
 											"objectClass": "Particles",
-											"sid": 133748292637602,
+											"sid": 564143957560380,
 											"behaviorType": "Timer",
 											"parameters": {
 												"duration": "Particles.Timeout",

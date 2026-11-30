@@ -3,15 +3,9 @@
 	"plugin-id": "Particles",
 	"sid": 238047195234477,
 	"isGlobal": false,
-	"editorNewInstanceIsReplica": true,
+	"editorNewInstanceIsReplica": false,
 	"instanceVariables": [],
-	"behaviorTypes": [
-		{
-			"behaviorId": "Timer",
-			"name": "Timer",
-			"sid": 678557051926065
-		}
-	],
+	"behaviorTypes": [],
 	"effectTypes": [],
 	"image": {
 		"width": 1,

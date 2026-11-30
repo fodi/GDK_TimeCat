@@ -1156,6 +1156,51 @@
 												"ping-pong": "no",
 												"repeat-count": "1"
 											}
+										},
+										{
+											"id": "set-face-object",
+											"objectClass": "3dCannon",
+											"sid": 797286658937492,
+											"parameters": {
+												"face": "bottom",
+												"object": "txCannonDead_Bottom"
+											}
+										},
+										{
+											"id": "set-face-object",
+											"objectClass": "3dCannon",
+											"sid": 783048545411465,
+											"parameters": {
+												"face": "front",
+												"object": "txCannonDead_Front"
+											}
+										},
+										{
+											"id": "set-face-object",
+											"objectClass": "3dCannon",
+											"sid": 494596460564264,
+											"parameters": {
+												"face": "left",
+												"object": "txCannonDead_Left"
+											}
+										},
+										{
+											"id": "set-face-object",
+											"objectClass": "3dCannon",
+											"sid": 785662464214735,
+											"parameters": {
+												"face": "right",
+												"object": "txCannonDead_Right"
+											}
+										},
+										{
+											"id": "set-face-object",
+											"objectClass": "3dCannon",
+											"sid": 798126797964008,
+											"parameters": {
+												"face": "top",
+												"object": "txCannonDead_Top"
+											}
 										}
 									],
 									"sid": 515455460940898,

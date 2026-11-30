@@ -267,9 +267,9 @@
 				{
 					"id": "set-function-return-value",
 					"objectClass": "Functions",
-					"sid": 378464548011383,
+					"sid": 735834523494692,
 					"parameters": {
-						"value": "-log10(100 / (percent)) * 33.2"
+						"value": "-log10(100 / percent) * 33.2"
 					}
 				}
 			],

@@ -1022,6 +1022,14 @@
 							}
 						},
 						{
+							"id": "set-default-color",
+							"objectClass": "Symbol",
+							"sid": 628872002007496,
+							"parameters": {
+								"color": "rgbEx(200, 200, 200)"
+							}
+						},
+						{
 							"id": "set-opacity",
 							"objectClass": "Symbol",
 							"sid": 860252419411402,
@@ -1032,13 +1040,13 @@
 						{
 							"id": "tween-one-property",
 							"objectClass": "Symbol",
-							"sid": 720934239899099,
+							"sid": 653840205082159,
 							"behaviorType": "Tween",
 							"parameters": {
 								"tags": "TWEEN_Symbol_Opacity",
 								"property": "offsetOpacity",
 								"end-value": "Functions.Rules_getNumber(PARAM_Symbol_Opacity)",
-								"time": "2",
+								"time": "0.6",
 								"ease": "easeoutcubic",
 								"destroy-on-complete": "no",
 								"loop": "no",

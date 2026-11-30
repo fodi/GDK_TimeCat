@@ -90,7 +90,7 @@
 							"sid": 251592869136348,
 							"behaviorType": "Tween",
 							"parameters": {
-								"tags": "TWEEN_bbPlayer_Dead_Color"
+								"tags": "TWEEN_bbPlayer_Color_Dead"
 							}
 						}
 					],
@@ -100,7 +100,7 @@
 							"objectClass": "bbPlayer",
 							"sid": 136949133170389,
 							"parameters": {
-								"color": "rgbEx(Self.Tween.Value(TWEEN_bbPlayer_Dead_Color), Self.Tween.Value(TWEEN_bbPlayer_Dead_Color), Self.Tween.Value(TWEEN_bbPlayer_Dead_Color))"
+								"color": "rgbEx(Self.Tween.Value(TWEEN_bbPlayer_Color_Dead), Self.Tween.Value(TWEEN_bbPlayer_Color_Dead), Self.Tween.Value(TWEEN_bbPlayer_Color_Dead))"
 							}
 						}
 					],

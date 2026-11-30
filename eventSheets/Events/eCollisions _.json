@@ -38,6 +38,7 @@
 							"id": "compare-instance-variable",
 							"objectClass": "Player",
 							"sid": 208870508755429,
+							"disabled": true,
 							"parameters": {
 								"instance-variable": "isDead",
 								"comparison": 0,
@@ -108,6 +109,11 @@
 										"instance-variable": "hasBounced",
 										"value": "YES"
 									}
+								},
+								{
+									"customAction": "onImpact",
+									"objectClass": "Projectile",
+									"sid": 905399368861150
 								}
 							],
 							"sid": 839077593046747
@@ -153,6 +159,11 @@
 										"instance-variable": "hasBounced",
 										"value": "YES"
 									}
+								},
+								{
+									"customAction": "onImpact",
+									"objectClass": "Projectile",
+									"sid": 302106610070800
 								}
 							],
 							"sid": 356888609795112
@@ -181,9 +192,9 @@
 							],
 							"actions": [
 								{
-									"id": "destroy",
+									"customAction": "remove",
 									"objectClass": "Projectile",
-									"sid": 823025509855134
+									"sid": 214767356246833
 								}
 							],
 							"sid": 572460066764052,
@@ -669,9 +680,9 @@
 							]
 						},
 						{
-							"id": "destroy",
+							"customAction": "remove",
 							"objectClass": "Projectile",
-							"sid": 289173567583963
+							"sid": 170208678724682
 						}
 					],
 					"sid": 986420137663087

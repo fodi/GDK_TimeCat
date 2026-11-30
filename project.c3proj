@@ -302,7 +302,12 @@
 					"txCannonIdle",
 					"txCannonAttacking",
 					"txIslandSide",
-					"txIslandTop"
+					"txIslandTop",
+					"txCannonDead_Right",
+					"txCannonDead_Left",
+					"txCannonDead_Top",
+					"txCannonDead_Bottom",
+					"txCannonDead_Front"
 				],
 				"subfolders": [],
 				"name": "Textures"
@@ -337,6 +342,11 @@
 			"members": [
 				"3dCannon",
 				"txCannonAttacking",
+				"txCannonDead_Bottom",
+				"txCannonDead_Front",
+				"txCannonDead_Left",
+				"txCannonDead_Right",
+				"txCannonDead_Top",
 				"txCannonIdle"
 			]
 		},
@@ -359,7 +369,8 @@
 			"fShadows",
 			"fCannon",
 			"f3DObstacles",
-			"fLights"
+			"fLights",
+			"fParticles"
 		],
 		"subfolders": []
 	},
@@ -1018,7 +1029,7 @@
 	},
 	"properties": {
 		"description": "",
-		"version": "60c",
+		"version": "61",
 		"autoIncrementVersion": false,
 		"author": "Lasermagnet Games",
 		"authorEmail": "games@lasermagnet.com",

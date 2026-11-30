@@ -1033,13 +1033,23 @@
 		},
 		{
 			"eventType": "variable",
-			"name": "TEMPLATE_Spawner_Dynamic",
+			"name": "TEMPLATE_Particles_Slow",
 			"type": "string",
-			"initialValue": "Spawner_Dynamic",
+			"initialValue": "Slow",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": true,
-			"sid": 666287540836049
+			"sid": 617750005588646
+		},
+		{
+			"eventType": "variable",
+			"name": "TEMPLATE_Particles_Projectile_Impact",
+			"type": "string",
+			"initialValue": "Projectile_Impact",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 733259745642621
 		},
 		{
 			"eventType": "comment",
@@ -1241,9 +1251,9 @@
 		},
 		{
 			"eventType": "variable",
-			"name": "TWEEN_bbPlayer_Dead_Color",
+			"name": "TWEEN_bbPlayer_Color_Dead",
 			"type": "string",
-			"initialValue": "bbPlayer_Dead_Color",
+			"initialValue": "bbPlayer_Color_Dead",
 			"comment": "",
 			"isStatic": false,
 			"isConstant": true,
