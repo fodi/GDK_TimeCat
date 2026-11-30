@@ -1048,7 +1048,7 @@
 												{
 													"id": "compare-instance-variable",
 													"objectClass": "Item",
-													"sid": 105402288466393,
+													"sid": 790342868854436,
 													"parameters": {
 														"instance-variable": "isDestroyed",
 														"comparison": 0,
@@ -1398,7 +1398,9 @@
 																			"parameters": {
 																				"which": "nearest",
 																				"x": "Player.X",
-																				"y": "Player.Y"
+																				"y": "Player.Y",
+																				"z": "0",
+																				"pick-all-tied": false
 																			}
 																		}
 																	],
@@ -2434,6 +2436,15 @@
 						{
 							"type": "comment",
 							"text": "Start carrying picked item"
+						},
+						{
+							"id": "log",
+							"objectClass": "Browser",
+							"sid": 229851145421471,
+							"parameters": {
+								"type": "log",
+								"message": "Player.colorName & \" player picked up \" & Item.itemType"
+							}
 						}
 					],
 					"sid": 703798291940540,
@@ -2457,6 +2468,15 @@
 								}
 							],
 							"actions": [
+								{
+									"id": "set-instvar-value",
+									"objectClass": "Item",
+									"sid": 162828727975890,
+									"parameters": {
+										"instance-variable": "isDestroyed",
+										"value": "YES"
+									}
+								},
 								{
 									"id": "destroy",
 									"objectClass": "Item",
@@ -2504,11 +2524,12 @@
 										"child": "Item",
 										"transform-x": false,
 										"transform-y": false,
+										"transform-z-elevation": false,
 										"transform-w": false,
 										"transform-h": false,
+										"transform-d": false,
 										"transform-a": false,
 										"transform-o": false,
-										"transform-z-elevation": false,
 										"transform-visibility": false,
 										"destroy-with-parent": true
 									}
@@ -3366,11 +3387,12 @@
 														"child": "Shield",
 														"transform-x": true,
 														"transform-y": true,
+														"transform-z-elevation": false,
 														"transform-w": false,
 														"transform-h": false,
+														"transform-d": false,
 														"transform-a": false,
 														"transform-o": false,
-														"transform-z-elevation": false,
 														"transform-visibility": false,
 														"destroy-with-parent": true
 													}
@@ -3456,11 +3478,12 @@
 														"child": "Shield",
 														"transform-x": true,
 														"transform-y": true,
+														"transform-z-elevation": false,
 														"transform-w": false,
 														"transform-h": false,
+														"transform-d": false,
 														"transform-a": false,
 														"transform-o": false,
-														"transform-z-elevation": false,
 														"transform-visibility": false,
 														"destroy-with-parent": true
 													}
@@ -3547,11 +3570,12 @@
 														"child": "Shield",
 														"transform-x": true,
 														"transform-y": true,
+														"transform-z-elevation": false,
 														"transform-w": false,
 														"transform-h": false,
+														"transform-d": false,
 														"transform-a": false,
 														"transform-o": false,
-														"transform-z-elevation": false,
 														"transform-visibility": false,
 														"destroy-with-parent": true
 													}
@@ -3761,11 +3785,12 @@
 										"child": "Particles",
 										"transform-x": true,
 										"transform-y": true,
+										"transform-z-elevation": false,
 										"transform-w": false,
 										"transform-h": false,
+										"transform-d": false,
 										"transform-a": false,
 										"transform-o": false,
-										"transform-z-elevation": false,
 										"transform-visibility": false,
 										"destroy-with-parent": false
 									}

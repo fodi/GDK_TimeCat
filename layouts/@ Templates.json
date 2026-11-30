@@ -26,6 +26,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 32,
 						"uid": 52,
@@ -35,6 +36,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -44,19 +46,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 494284426361228,
-						"expanded": true
 					},
 					"mesh": {
 						"cols": 2,
@@ -111,8 +111,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": -20
+						"z": -20,
+						"angle": 0
 					}
 				},
 				{
@@ -135,6 +135,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 9,
 						"uid": 97,
@@ -144,6 +145,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -153,19 +155,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 236203532188886,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -182,8 +182,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": -1
+						"z": -1,
+						"angle": 0
 					}
 				},
 				{
@@ -215,6 +215,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 9,
@@ -227,6 +228,7 @@
 									"z": false,
 									"w": true,
 									"h": true,
+									"de": true,
 									"a": false,
 									"o": false,
 									"v": false,
@@ -242,6 +244,7 @@
 									"z": true,
 									"w": true,
 									"h": true,
+									"de": true,
 									"a": true,
 									"o": false,
 									"v": false,
@@ -256,6 +259,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -265,19 +269,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 375535735700021,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -294,8 +296,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": -1
+						"z": -1,
+						"angle": 0
 					}
 				},
 				{
@@ -318,6 +320,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 9,
 						"uid": 10,
@@ -327,6 +330,7 @@
 							"z": false,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -336,19 +340,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 549565297199005,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -365,8 +367,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": -0.5
+						"z": -0.5,
+						"angle": 0
 					}
 				},
 				{
@@ -393,6 +395,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 40,
 						"uid": 45,
@@ -402,6 +405,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -411,19 +415,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 647605630339063,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -440,8 +442,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -478,6 +480,7 @@
 							"properties": {}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 14,
@@ -490,6 +493,7 @@
 									"z": true,
 									"w": true,
 									"h": true,
+									"de": true,
 									"a": true,
 									"o": false,
 									"v": false,
@@ -505,6 +509,7 @@
 									"z": true,
 									"w": true,
 									"h": true,
+									"de": true,
 									"a": true,
 									"o": false,
 									"v": false,
@@ -519,6 +524,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -528,19 +534,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 919295171424457,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -557,8 +561,8 @@
 							0.9647058823529412,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -631,10 +635,12 @@
 						"Solid": {
 							"properties": {
 								"enabled": false,
+								"use-instance-tags": false,
 								"tags": ""
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 7,
@@ -647,6 +653,7 @@
 									"z": true,
 									"w": false,
 									"h": false,
+									"de": false,
 									"a": false,
 									"o": false,
 									"v": false,
@@ -662,6 +669,7 @@
 									"z": true,
 									"w": false,
 									"h": false,
+									"de": false,
 									"a": false,
 									"o": false,
 									"v": false,
@@ -677,6 +685,7 @@
 									"z": false,
 									"w": false,
 									"h": false,
+									"de": false,
 									"a": false,
 									"o": false,
 									"v": false,
@@ -692,6 +701,7 @@
 									"z": false,
 									"w": false,
 									"h": false,
+									"de": false,
 									"a": false,
 									"o": false,
 									"v": false,
@@ -706,6 +716,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -715,19 +726,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 117359225502778,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -744,8 +753,8 @@
 							0,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -775,14 +784,12 @@
 						"Solid": {
 							"properties": {
 								"enabled": true,
+								"use-instance-tags": false,
 								"tags": "Wall"
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 602784574947435,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -798,8 +805,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -816,10 +823,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 659697957369555,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -835,8 +839,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -876,6 +880,7 @@
 						"Solid": {
 							"properties": {
 								"enabled": true,
+								"use-instance-tags": false,
 								"tags": "Item"
 							}
 						},
@@ -885,6 +890,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 32,
@@ -897,6 +903,7 @@
 									"z": false,
 									"w": false,
 									"h": false,
+									"de": false,
 									"a": false,
 									"o": false,
 									"v": false,
@@ -911,6 +918,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -920,19 +928,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 413020137349645,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -949,8 +955,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -989,10 +995,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 640583245407372,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -1008,8 +1011,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1038,6 +1041,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 24,
 						"uid": 33,
@@ -1047,6 +1051,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -1056,19 +1061,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 128168351857394,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1085,8 +1088,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1137,6 +1140,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 15,
@@ -1149,6 +1153,7 @@
 									"z": false,
 									"w": false,
 									"h": false,
+									"de": false,
 									"a": true,
 									"o": false,
 									"v": true,
@@ -1163,6 +1168,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -1172,19 +1178,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 703641896788226,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1201,15 +1205,15 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
 					"type": "3dCannon",
 					"properties": {
 						"shape": "box",
-						"z-height": 32,
+						"z-origin": "back",
 						"initially-visible": true,
 						"face-back": false,
 						"face-front": true,
@@ -1237,6 +1241,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 15,
 						"uid": 36,
@@ -1246,6 +1251,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": true,
 							"o": false,
 							"v": true,
@@ -1255,19 +1261,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 2.220446049250313e-16,
 							"transformH": 2.220446049250313e-16,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 502404143425560,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1284,8 +1288,9 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"depth": 32,
+						"angle": 0
 					}
 				},
 				{
@@ -1528,6 +1533,26 @@
 											[
 												"ssm",
 												true
+											],
+											[
+												"twpd",
+												true
+											],
+											[
+												"sam",
+												true
+											],
+											[
+												"tgs",
+												true
+											],
+											[
+												"d",
+												true
+											],
+											[
+												"sz",
+												true
 											]
 										]
 									}
@@ -1535,10 +1560,6 @@
 							}
 						],
 						"replicasUIDs": null
-					},
-					"instanceFolderItem": {
-						"sid": 119510804584476,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1555,8 +1576,8 @@
 							0.9568627450980393,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1573,6 +1594,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 43,
@@ -1582,6 +1604,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -1591,19 +1614,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 443441534028524,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1620,8 +1641,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1638,6 +1659,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 44,
@@ -1647,6 +1669,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -1656,19 +1679,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 296856928410894,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1685,8 +1706,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1719,9 +1740,9 @@
 						"tilemapData": {
 							"width": 4,
 							"height": 4,
-							"max-width": 22,
-							"max-height": 14,
-							"data": "1,2x7,13,10x0,2,2x8,14,10x0,2,2x8,14,10x0,3,2x9,15,262x0"
+							"max-width": 4,
+							"max-height": 4,
+							"data": "1,2x7,13,2,2x8,14,2,2x8,14,3,2x9,15"
 						},
 						"tile-width": 64,
 						"tile-height": 64,
@@ -1730,6 +1751,7 @@
 						"tile-x-spacing": 0,
 						"tile-y-spacing": 0
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 40,
@@ -1742,6 +1764,7 @@
 									"z": true,
 									"w": true,
 									"h": true,
+									"de": true,
 									"a": true,
 									"o": false,
 									"v": false,
@@ -1756,6 +1779,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -1765,19 +1789,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 601953918370568,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1794,7 +1816,7 @@
 							1,
 							1
 						],
-						"zElevation": 0
+						"z": 0
 					}
 				},
 				{
@@ -1811,10 +1833,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 333387262637419,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"mesh": {
 						"cols": 2,
 						"rows": 2,
@@ -1868,15 +1887,15 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
 					"type": "3dObstacle1",
 					"properties": {
 						"shape": "box",
-						"z-height": 14,
+						"z-origin": "back",
 						"initially-visible": true,
 						"face-back": false,
 						"face-front": true,
@@ -1901,14 +1920,12 @@
 						"Solid": {
 							"properties": {
 								"enabled": true,
+								"use-instance-tags": false,
 								"tags": "Obstacle"
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 863695023965939,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -1924,15 +1941,16 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"depth": 14,
+						"angle": 0
 					}
 				},
 				{
 					"type": "3dTerrain",
 					"properties": {
 						"shape": "box",
-						"z-height": 16,
+						"z-origin": "back",
 						"initially-visible": true,
 						"face-back": false,
 						"face-front": true,
@@ -1954,10 +1972,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 993108744417361,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -1973,8 +1988,9 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"depth": 16,
+						"angle": 0
 					}
 				},
 				{
@@ -2001,10 +2017,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 978317431607951,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -2020,8 +2033,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -2048,10 +2061,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 863636515511109,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -2067,8 +2077,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -2095,6 +2105,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 7,
 						"uid": 22,
@@ -2104,6 +2115,7 @@
 							"z": true,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2113,19 +2125,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 2.220446049250313e-16,
 							"transformH": 2.220446049250313e-16,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 750965238210234,
-						"expanded": true
 					},
 					"mesh": {
 						"cols": 2,
@@ -2180,15 +2190,15 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
 					"type": "3dStoneParticle",
 					"properties": {
 						"shape": "box",
-						"z-height": 8,
+						"z-origin": "back",
 						"initially-visible": true,
 						"face-back": false,
 						"face-front": true,
@@ -2216,6 +2226,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 84,
@@ -2225,6 +2236,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -2234,19 +2246,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 2.220446049250313e-16,
 							"transformH": 2.220446049250313e-16,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 533120117668365,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -2263,8 +2273,9 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"depth": 8,
+						"angle": 0
 					}
 				},
 				{
@@ -2281,6 +2292,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 41,
@@ -2290,6 +2302,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2299,19 +2312,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 801372077212985,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -2328,8 +2339,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -2346,6 +2357,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 55,
@@ -2355,6 +2367,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2364,19 +2377,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 557619077876202,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -2393,8 +2404,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -2411,6 +2422,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 85,
@@ -2420,6 +2432,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2429,19 +2442,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 324131591874763,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -2458,8 +2469,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -2476,6 +2487,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 86,
@@ -2485,6 +2497,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2494,19 +2507,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 176311984401305,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -2523,8 +2534,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -2541,6 +2552,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 87,
@@ -2550,6 +2562,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2559,19 +2572,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 258055510818262,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -2588,8 +2599,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -2606,6 +2617,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 7,
 						"uid": 96,
@@ -2615,6 +2627,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2624,19 +2637,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 567760074873334,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -2653,8 +2664,8 @@
 							1,
 							1
 						],
+						"z": 0,
 						"angle": 0,
-						"zElevation": 0,
 						"blendMode": "destination-in"
 					}
 				},
@@ -2684,6 +2695,7 @@
 						"initWidth": 0
 					},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 7,
 						"uid": 83,
@@ -2693,6 +2705,7 @@
 							"z": false,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -2702,19 +2715,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 416529121214670,
-						"expanded": true
 					},
 					"mesh": {
 						"cols": 2,
@@ -2769,8 +2780,8 @@
 							1,
 							0.4
 						],
+						"z": 1,
 						"angle": 0,
-						"zElevation": 1,
 						"blendMode": "additive"
 					}
 				},
@@ -2808,10 +2819,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 437490164724051,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -2827,8 +2835,8 @@
 							0.9803921568627451,
 							1
 						],
-						"angle": 0,
-						"zElevation": 16
+						"z": 16,
+						"angle": 0
 					}
 				},
 				{
@@ -3071,6 +3079,26 @@
 											[
 												"ssm",
 												true
+											],
+											[
+												"twpd",
+												true
+											],
+											[
+												"sam",
+												true
+											],
+											[
+												"tgs",
+												true
+											],
+											[
+												"d",
+												true
+											],
+											[
+												"sz",
+												true
 											]
 										]
 									}
@@ -3078,10 +3106,6 @@
 							}
 						],
 						"replicasUIDs": null
-					},
-					"instanceFolderItem": {
-						"sid": 978051824880542,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -3098,8 +3122,8 @@
 							0.9647058823529412,
 							1
 						],
-						"angle": 0,
-						"zElevation": 19
+						"z": 19,
+						"angle": 0
 					}
 				},
 				{
@@ -3146,6 +3170,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -3155,19 +3180,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 2.220446049250313e-16,
 							"transformH": 2.220446049250313e-16,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 821236109252383,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -3184,8 +3207,8 @@
 							0.9647058823529412,
 							1
 						],
+						"z": 19,
 						"angle": 3.141592653589793,
-						"zElevation": 19,
 						"blendMode": "additive"
 					}
 				},
@@ -3203,6 +3226,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 14,
 						"uid": 25,
@@ -3212,6 +3236,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -3221,19 +3246,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 2.220446049250313e-16,
 							"transformH": 2.220446049250313e-16,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 190333952582812,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -3250,8 +3273,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 20
+						"z": 20,
+						"angle": 0
 					}
 				},
 				{
@@ -3280,6 +3303,7 @@
 						"lookTargetOffsetY": 0
 					},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 24,
@@ -3292,6 +3316,7 @@
 									"z": false,
 									"w": false,
 									"h": false,
+									"de": false,
 									"a": false,
 									"o": false,
 									"v": false,
@@ -3306,6 +3331,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -3315,19 +3341,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 453823533597273,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -3344,8 +3368,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 50
+						"z": 50,
+						"angle": 0
 					}
 				},
 				{
@@ -3362,6 +3386,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": 7,
 						"uid": 73,
@@ -3371,6 +3396,7 @@
 							"z": true,
 							"w": false,
 							"h": false,
+							"de": false,
 							"a": false,
 							"o": false,
 							"v": false,
@@ -3380,19 +3406,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 574221979023541,
-						"expanded": true
 					},
 					"mesh": {
 						"cols": 2,
@@ -3447,8 +3471,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 50
+						"z": 50,
+						"angle": 0
 					}
 				}
 			],
@@ -3470,6 +3494,7 @@
 				1
 			],
 			"isTransparent": false,
+			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
 			"scaleRate": 1,
@@ -3482,69 +3507,14 @@
 			"global": false
 		}
 	],
-	"scene-graphs-folder-root": {
-		"items": [
-			{
-				"sid": 375535735700021,
-				"expanded": true
-			},
-			{
-				"sid": 919295171424457,
-				"expanded": true
-			},
-			{
-				"sid": 117359225502778,
-				"expanded": true
-			},
-			{
-				"sid": 602784574947435,
-				"expanded": true
-			},
-			{
-				"sid": 659697957369555,
-				"expanded": true
-			},
-			{
-				"sid": 413020137349645,
-				"expanded": true
-			},
-			{
-				"sid": 640583245407372,
-				"expanded": true
-			},
-			{
-				"sid": 703641896788226,
-				"expanded": true
-			},
-			{
-				"sid": 119510804584476,
-				"expanded": true
-			},
-			{
-				"sid": 443441534028524,
-				"expanded": true
-			},
-			{
-				"sid": 296856928410894,
-				"expanded": true
-			},
-			{
-				"sid": 601953918370568,
-				"expanded": true
-			},
-			{
-				"sid": 453823533597273,
-				"expanded": true
-			}
-		],
-		"subfolders": []
-	},
 	"sid": 281279063636915,
 	"nonworld-instances": [],
 	"effectTypes": [],
 	"width": 640,
 	"height": 640,
 	"unboundedScrolling": true,
+	"sampling": "auto",
+	"ambientLight": 0.03,
 	"vpX": 0.5,
 	"vpY": 0.5,
 	"projection": "orthographic",

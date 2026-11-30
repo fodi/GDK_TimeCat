@@ -24,6 +24,7 @@
 				1
 			],
 			"isTransparent": false,
+			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
 			"scaleRate": 1,
@@ -58,6 +59,7 @@
 				1
 			],
 			"isTransparent": true,
+			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
 			"scaleRate": 1,
@@ -92,6 +94,7 @@
 				1
 			],
 			"isTransparent": true,
+			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
 			"scaleRate": 1,
@@ -126,6 +129,7 @@
 				1
 			],
 			"isTransparent": true,
+			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
 			"scaleRate": 1,
@@ -160,6 +164,7 @@
 				1
 			],
 			"isTransparent": false,
+			"sampling": "auto",
 			"parallaxX": 0,
 			"parallaxY": 0,
 			"scaleRate": 1,
@@ -228,6 +233,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 5,
@@ -237,6 +243,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -246,19 +253,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 177950579560677,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -275,8 +280,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -302,10 +307,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 572414682995868,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -321,8 +323,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -377,10 +379,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 603283237408536,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -396,8 +395,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -452,10 +451,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 317990647300055,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -471,8 +467,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -527,10 +523,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 909543243546111,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -546,8 +539,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -602,10 +595,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 945032463936702,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -621,8 +611,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -649,10 +639,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 413678160918218,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -668,8 +655,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -696,10 +683,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 144239580205818,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -715,8 +699,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -743,10 +727,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 278331386383714,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -762,8 +743,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -790,10 +771,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 467856491145831,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -809,8 +787,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -865,10 +843,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 568952448329204,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -884,8 +859,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				}
 			],
@@ -907,6 +882,117 @@
 				1
 			],
 			"isTransparent": true,
+			"sampling": "auto",
+			"parallaxX": 0,
+			"parallaxY": 0,
+			"scaleRate": 1,
+			"forceOwnTexture": false,
+			"renderingMode": "2d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false
+		},
+		{
+			"name": "UI_Touch",
+			"overriden": 0,
+			"subLayers": [],
+			"instances": [
+				{
+					"type": "UI_Touch_Action",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Default",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 99,
+					"sid": 374397732432234,
+					"tags": "",
+					"instanceVariables": {
+						"touchId": -1,
+						"touchDuration": 0
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 420,
+						"y": -58,
+						"width": 100,
+						"height": 100,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							0.5
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "UI_Touch_Direction",
+					"properties": {
+						"initially-visible": false,
+						"initial-animation": "Default",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 100,
+					"sid": 312274553550905,
+					"tags": "",
+					"instanceVariables": {
+						"touchId": -1,
+						"touchDuration": 0
+					},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 220,
+						"y": -58,
+						"width": 50,
+						"height": 50,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							0.5
+						],
+						"z": 0,
+						"angle": 0
+					}
+				}
+			],
+			"sid": 397071247214875,
+			"effectTypes": [],
+			"isInitiallyVisible": true,
+			"isInitiallyInteractive": true,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0.3686274509803922,
+				0.3686274509803922,
+				0.3686274509803922,
+				1
+			],
+			"isTransparent": true,
+			"sampling": "auto",
 			"parallaxX": 0,
 			"parallaxY": 0,
 			"scaleRate": 1,
@@ -957,10 +1043,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 758796240277069,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -976,8 +1059,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -992,10 +1075,7 @@
 					"tags": "",
 					"instanceVariables": {},
 					"behaviors": {},
-					"instanceFolderItem": {
-						"sid": 262331297230804,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -1011,7 +1091,7 @@
 							1,
 							1
 						],
-						"zElevation": 0
+						"z": 0
 					}
 				}
 			],
@@ -1033,6 +1113,7 @@
 				1
 			],
 			"isTransparent": true,
+			"sampling": "auto",
 			"parallaxX": 1,
 			"parallaxY": 1,
 			"scaleRate": 1,
@@ -1083,10 +1164,7 @@
 							}
 						}
 					},
-					"instanceFolderItem": {
-						"sid": 458443380212977,
-						"expanded": true
-					},
+					"materialSurfaceType": "smooth",
 					"showing": true,
 					"locked": false,
 					"world": {
@@ -1102,8 +1180,8 @@
 							0,
 							0.5
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1158,6 +1236,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 38,
@@ -1167,6 +1246,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -1176,19 +1256,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 562936885722595,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1205,8 +1283,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1261,6 +1339,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 31,
@@ -1270,6 +1349,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -1279,19 +1359,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 677649543551440,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1308,8 +1386,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1364,6 +1442,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 53,
@@ -1373,6 +1452,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -1382,19 +1462,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 589121565631105,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1411,8 +1489,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1467,6 +1545,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 54,
@@ -1476,6 +1555,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -1485,19 +1565,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 275030762111258,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1514,8 +1592,8 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				},
 				{
@@ -1570,6 +1648,7 @@
 							}
 						}
 					},
+					"materialSurfaceType": "smooth",
 					"sceneGraphData": {
 						"parent-uid": null,
 						"uid": 98,
@@ -1579,6 +1658,7 @@
 							"z": true,
 							"w": true,
 							"h": true,
+							"de": true,
 							"a": true,
 							"o": false,
 							"v": false,
@@ -1588,19 +1668,17 @@
 						"preview": {
 							"transformX": 0,
 							"transformY": 0,
-							"transformZElevation": 0,
+							"transformZ": 0,
 							"transformW": 0,
 							"transformH": 0,
+							"transformD": 0,
 							"transformA": 0,
 							"transformSX": 0,
 							"transformSY": 0,
+							"transformSZ": 0,
 							"transformO": 0,
 							"previewSceneGraph": false
 						}
-					},
-					"instanceFolderItem": {
-						"sid": 232116250277259,
-						"expanded": true
 					},
 					"showing": true,
 					"locked": false,
@@ -1617,15 +1695,15 @@
 							1,
 							1
 						],
-						"angle": 0,
-						"zElevation": 0
+						"z": 0,
+						"angle": 0
 					}
 				}
 			],
 			"sid": 131282980512041,
 			"effectTypes": [],
 			"isInitiallyVisible": false,
-			"isInitiallyInteractive": false,
+			"isInitiallyInteractive": true,
 			"isHTMLElementsLayer": false,
 			"color": [
 				1,
@@ -1640,6 +1718,7 @@
 				1
 			],
 			"isTransparent": true,
+			"sampling": "auto",
 			"parallaxX": 0,
 			"parallaxY": 0,
 			"scaleRate": 1,
@@ -1652,16 +1731,14 @@
 			"global": false
 		}
 	],
-	"scene-graphs-folder-root": {
-		"items": [],
-		"subfolders": []
-	},
 	"sid": 188382131432771,
 	"nonworld-instances": [],
 	"effectTypes": [],
 	"width": 640,
 	"height": 360,
 	"unboundedScrolling": true,
+	"sampling": "auto",
+	"ambientLight": 0.03,
 	"vpX": 0.5,
 	"vpY": 0.5,
 	"projection": "perspective",

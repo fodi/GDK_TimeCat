@@ -2397,6 +2397,661 @@
 		{
 			"eventType": "group",
 			"disabled": false,
+			"title": "Player 8",
+			"description": "Touch",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-any-touch-start",
+							"objectClass": "Touch",
+							"sid": 627133416169805
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 101869558929551,
+							"parameters": {
+								"variable": "hasLevelEnded",
+								"comparison": 0,
+								"value": "NO"
+							}
+						}
+					],
+					"actions": [],
+					"sid": 689735487031045,
+					"children": [
+						{
+							"eventType": "comment",
+							"text": "If player 8 is not in the game yet, spawn them on the first touch"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "Player",
+									"sid": 587188430977796,
+									"parameters": {
+										"instance-variable": "playerId",
+										"comparison": 0,
+										"value": "8"
+									}
+								}
+							],
+							"actions": [],
+							"sid": 651079165023012
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "else",
+									"objectClass": "System",
+									"sid": 744788216687010
+								}
+							],
+							"actions": [
+								{
+									"customAction": "onAction",
+									"objectClass": "Player",
+									"sid": 250778602504652,
+									"parameters": [
+										"8"
+									]
+								}
+							],
+							"sid": 181753181738830
+						},
+						{
+							"eventType": "comment",
+							"text": "Start direction input"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-two-values",
+									"objectClass": "System",
+									"sid": 668951718173106,
+									"parameters": {
+										"first-value": "Touch.XForID(Touch.TouchID, LAYER_UI_Touch)",
+										"comparison": 2,
+										"second-value": "LayoutWidth * 0.5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-instvar-value",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 415106702395517,
+									"parameters": {
+										"instance-variable": "touchId",
+										"value": "Touch.TouchID"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 885484768917876,
+									"parameters": {
+										"x": "Touch.XForID(Self.touchId, LAYER_UI_Touch)",
+										"y": "Touch.YForID(Self.touchId, LAYER_UI_Touch)"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 709837664399160,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "log",
+									"objectClass": "Browser",
+									"sid": 816193428443223,
+									"disabled": true,
+									"parameters": {
+										"type": "log",
+										"message": "\"Touch direction start ID: \" & Touch.TouchID"
+									}
+								}
+							],
+							"sid": 314060537513207
+						},
+						{
+							"eventType": "comment",
+							"text": "Start action / aim input"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "else",
+									"objectClass": "System",
+									"sid": 640935629856829
+								}
+							],
+							"actions": [
+								{
+									"id": "set-instvar-value",
+									"objectClass": "UI_Touch_Action",
+									"sid": 568194181398237,
+									"parameters": {
+										"instance-variable": "touchDuration",
+										"value": "0"
+									}
+								},
+								{
+									"id": "set-instvar-value",
+									"objectClass": "UI_Touch_Action",
+									"sid": 765288159912443,
+									"parameters": {
+										"instance-variable": "touchId",
+										"value": "Touch.TouchID"
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "UI_Touch_Action",
+									"sid": 113140180189485,
+									"parameters": {
+										"x": "Touch.XForID(Self.touchId, LAYER_UI_Touch)",
+										"y": "Touch.YForID(Self.touchId, LAYER_UI_Touch)"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "UI_Touch_Action",
+									"sid": 253697836499576,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "log",
+									"objectClass": "Browser",
+									"sid": 799605968719034,
+									"disabled": true,
+									"parameters": {
+										"type": "log",
+										"message": "\"Touch aim start ID: \" & Touch.TouchID"
+									}
+								}
+							],
+							"sid": 281914971623865
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-in-touch",
+							"objectClass": "Touch",
+							"sid": 594396042757313
+						},
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "Player",
+							"sid": 901173777299922,
+							"parameters": {
+								"instance-variable": "playerId",
+								"comparison": 0,
+								"value": "8"
+							}
+						}
+					],
+					"actions": [],
+					"sid": 789113168250023,
+					"children": [
+						{
+							"eventType": "comment",
+							"text": "Update direction"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-visible",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 297075941213082
+								}
+							],
+							"actions": [],
+							"sid": 170775705428302,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "pick-overlapping-point",
+											"objectClass": "System",
+											"sid": 275611872167520,
+											"parameters": {
+												"object": "UI_Touch_Direction",
+												"x": "Touch.XForID(UI_Touch_Direction.touchId, LAYER_UI_Touch)",
+												"y": "Touch.YForID(UI_Touch_Direction.touchId, LAYER_UI_Touch)"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "UI_Touch_Direction",
+											"sid": 429548718581396,
+											"parameters": {
+												"animation": "ANIM_Default",
+												"from": "beginning"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Player",
+											"sid": 581096449406941,
+											"parameters": {
+												"instance-variable": "IN_Move",
+												"value": "NO"
+											}
+										}
+									],
+									"sid": 947544482665724
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 170205894392766
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "UI_Touch_Direction",
+											"sid": 935987954543458,
+											"parameters": {
+												"animation": "ANIM_Aim",
+												"from": "beginning"
+											}
+										},
+										{
+											"id": "set-angle-toward-position",
+											"objectClass": "UI_Touch_Direction",
+											"sid": 652328770042635,
+											"parameters": {
+												"x": "Touch.XForID(Self.touchId, LAYER_UI_Touch)",
+												"y": "Touch.YForID(Self.touchId, LAYER_UI_Touch)"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Player",
+											"sid": 402570391451903,
+											"parameters": {
+												"instance-variable": "IN_Move",
+												"value": "YES"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Player",
+											"sid": 320974211563290,
+											"parameters": {
+												"instance-variable": "IN_Move_Angle",
+												"value": "UI_Touch_Direction.Angle"
+											}
+										}
+									],
+									"sid": 924651064286423
+								}
+							]
+						},
+						{
+							"eventType": "comment",
+							"text": "Update action button"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-visible",
+									"objectClass": "UI_Touch_Action",
+									"sid": 117456339719011
+								}
+							],
+							"actions": [
+								{
+									"id": "add-to-instvar",
+									"objectClass": "UI_Touch_Action",
+									"sid": 815528862211225,
+									"parameters": {
+										"instance-variable": "touchDuration",
+										"value": "dt"
+									}
+								}
+							],
+							"sid": 321265656386752,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "pick-overlapping-point",
+											"objectClass": "System",
+											"sid": 197185493648374,
+											"parameters": {
+												"object": "UI_Touch_Action",
+												"x": "Touch.XForID(UI_Touch_Action.touchId, LAYER_UI_Touch)",
+												"y": "Touch.YForID(UI_Touch_Action.touchId, LAYER_UI_Touch)"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "UI_Touch_Action",
+											"sid": 900694820694434,
+											"parameters": {
+												"animation": "ANIM_Default",
+												"from": "beginning"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Player",
+											"sid": 844795388933385,
+											"parameters": {
+												"instance-variable": "IN_Aim",
+												"value": "NO"
+											}
+										}
+									],
+									"sid": 210705137671121
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "else",
+											"objectClass": "System",
+											"sid": 669251077892517
+										}
+									],
+									"actions": [
+										{
+											"id": "set-animation",
+											"objectClass": "UI_Touch_Action",
+											"sid": 875778898176520,
+											"parameters": {
+												"animation": "ANIM_Aim",
+												"from": "beginning"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Player",
+											"sid": 905136814675533,
+											"parameters": {
+												"instance-variable": "IN_Aim",
+												"value": "YES"
+											}
+										}
+									],
+									"sid": 560798106810335
+								}
+							]
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-any-touch-end",
+							"objectClass": "Touch",
+							"sid": 879764295308773
+						},
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "Player",
+							"sid": 445471417780360,
+							"parameters": {
+								"instance-variable": "playerId",
+								"comparison": 0,
+								"value": "8"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "log",
+							"objectClass": "Browser",
+							"sid": 103281428782367,
+							"disabled": true,
+							"parameters": {
+								"type": "log",
+								"message": "\"Touch end ID: \" & Touch.TouchID"
+							}
+						}
+					],
+					"sid": 988430816383472,
+					"children": [
+						{
+							"eventType": "comment",
+							"text": "End direction input"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-visible",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 539471023326312
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 250779422148775,
+									"parameters": {
+										"instance-variable": "touchId",
+										"comparison": 0,
+										"value": "Touch.TouchID"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-instvar-value",
+									"objectClass": "Player",
+									"sid": 595504121828431,
+									"parameters": {
+										"instance-variable": "IN_Move",
+										"value": "NO"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 785844023409566,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								},
+								{
+									"id": "set-instvar-value",
+									"objectClass": "UI_Touch_Direction",
+									"sid": 969518648810093,
+									"parameters": {
+										"instance-variable": "touchId",
+										"value": "NOTHING"
+									}
+								},
+								{
+									"id": "log",
+									"objectClass": "Browser",
+									"sid": 102607513256725,
+									"disabled": true,
+									"parameters": {
+										"type": "log",
+										"message": "\"Touch: end direction\""
+									}
+								}
+							],
+							"sid": 478393770890156
+						},
+						{
+							"eventType": "comment",
+							"text": "End action / aim input"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-visible",
+									"objectClass": "UI_Touch_Action",
+									"sid": 459090622603516
+								},
+								{
+									"id": "compare-instance-variable",
+									"objectClass": "UI_Touch_Action",
+									"sid": 562465381794356,
+									"parameters": {
+										"instance-variable": "touchId",
+										"comparison": 0,
+										"value": "Touch.TouchID"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "log",
+									"objectClass": "Browser",
+									"sid": 510231781144745,
+									"disabled": true,
+									"parameters": {
+										"type": "log",
+										"message": "\"Touch: end action\""
+									}
+								}
+							],
+							"sid": 445726498046359,
+							"children": [
+								{
+									"eventType": "comment",
+									"text": "If touch was short and ended on the action button, run action (open tile)"
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-animation-playing",
+											"objectClass": "UI_Touch_Action",
+											"sid": 459275592456773,
+											"parameters": {
+												"animation": "ANIM_Default"
+											}
+										},
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "UI_Touch_Action",
+											"sid": 444699786643342,
+											"parameters": {
+												"instance-variable": "touchDuration",
+												"comparison": 3,
+												"value": "C_Touch_Duration_Short"
+											}
+										}
+									],
+									"actions": [
+										{
+											"customAction": "onAction",
+											"objectClass": "Player",
+											"sid": 382368698824151,
+											"parameters": [
+												"8"
+											]
+										}
+									],
+									"sid": 155669385748194
+								},
+								{
+									"eventType": "comment",
+									"text": "If touch ended off the action button, run action (attack) and stop aiming"
+								},
+								{
+									"bookmark": true,
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "is-animation-playing",
+											"objectClass": "UI_Touch_Action",
+											"sid": 763767845605136,
+											"parameters": {
+												"animation": "ANIM_Aim"
+											}
+										}
+									],
+									"actions": [
+										{
+											"customAction": "onAction",
+											"objectClass": "Player",
+											"sid": 942559105478710,
+											"parameters": [
+												"8"
+											]
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "Player",
+											"sid": 333437806635596,
+											"parameters": {
+												"instance-variable": "IN_Aim",
+												"value": "NO"
+											}
+										}
+									],
+									"sid": 922860533095700
+								},
+								{
+									"eventType": "block",
+									"conditions": [],
+									"actions": [
+										{
+											"id": "set-visible",
+											"objectClass": "UI_Touch_Action",
+											"sid": 353360029796101,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										},
+										{
+											"id": "set-instvar-value",
+											"objectClass": "UI_Touch_Action",
+											"sid": 203863908452654,
+											"parameters": {
+												"instance-variable": "touchId",
+												"value": "NOTHING"
+											}
+										}
+									],
+									"sid": 723896187639777
+								}
+							]
+						}
+					]
+				}
+			],
+			"sid": 450070308347466
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
 			"title": "Level controls",
 			"description": "",
 			"isActiveOnStart": true,
@@ -2455,55 +3110,39 @@
 					],
 					"actions": [
 						{
-							"type": "comment",
-							"text": "Reset a few things"
-						},
-						{
-							"id": "reset-global-variables",
-							"objectClass": "System",
-							"sid": 156452554798401,
-							"parameters": {
-								"reset-static": false
-							}
-						},
-						{
-							"id": "stop-all-timers",
-							"objectClass": "GlobalTimer",
-							"sid": 897732364022021,
-							"behaviorType": "Timer"
-						},
-						{
-							"id": "set-layer-visible",
-							"objectClass": "System",
-							"sid": 365066797111555,
-							"parameters": {
-								"layer": "LAYER_UI_GameOver",
-								"visibility": "invisible"
-							}
-						},
-						{
-							"id": "set-time-scale",
-							"objectClass": "System",
-							"sid": 899307758586562,
-							"parameters": {
-								"time-scale": "1"
-							}
-						},
-						{
-							"type": "comment",
-							"text": "Exit to menu"
-						},
-						{
-							"id": "go-to-layout",
-							"objectClass": "System",
-							"sid": 420948035366144,
-							"parameters": {
-								"layout": "Menu"
-							}
+							"callFunction": "restart",
+							"sid": 175964640655774
 						}
 					],
 					"sid": 994832767097699,
 					"isOrBlock": true
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-hold",
+							"objectClass": "Touch",
+							"sid": 247001990544363
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 952068537632780,
+							"parameters": {
+								"variable": "hasLevelEnded",
+								"comparison": 0,
+								"value": "YES"
+							}
+						}
+					],
+					"actions": [
+						{
+							"callFunction": "restart",
+							"sid": 627650735214800
+						}
+					],
+					"sid": 395589551184396
 				},
 				{
 					"eventType": "comment",
@@ -2697,120 +3336,120 @@
 								}
 							],
 							"sid": 675639720816591
-						},
-						{
-							"eventType": "comment",
-							"text": "Spawn a cannon"
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 739235138449009,
-									"parameters": {
-										"key": 67
-									}
-								},
-								{
-									"id": "key-is-down",
-									"objectClass": "Keyboard",
-									"sid": 724391357347612,
-									"parameters": {
-										"key": 16
-									}
-								}
-							],
-							"actions": [
-								{
-									"customAction": "spawn",
-									"objectClass": "Cannon",
-									"sid": 806411423436956
-								}
-							],
-							"sid": 519932586503902
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 106318779712414,
-									"parameters": {
-										"key": 86
-									}
-								},
-								{
-									"id": "key-is-down",
-									"objectClass": "Keyboard",
-									"sid": 644762738486652,
-									"parameters": {
-										"key": 16
-									}
-								},
-								{
-									"id": "for-each",
-									"objectClass": "System",
-									"sid": 711800483407804,
-									"parameters": {
-										"object": "Cannon"
-									}
-								}
-							],
-							"actions": [
-								{
-									"customAction": "attack",
-									"objectClass": "Cannon",
-									"sid": 466193081021168
-								}
-							],
-							"sid": 991599422708963
-						},
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 729463005155382,
-									"parameters": {
-										"key": 66
-									}
-								},
-								{
-									"id": "key-is-down",
-									"objectClass": "Keyboard",
-									"sid": 247891095024163,
-									"parameters": {
-										"key": 16
-									}
-								},
-								{
-									"id": "for-each",
-									"objectClass": "System",
-									"sid": 730393131332896,
-									"parameters": {
-										"object": "Cannon"
-									}
-								}
-							],
-							"actions": [
-								{
-									"customAction": "changeHealth",
-									"objectClass": "Cannon",
-									"sid": 277536009514108,
-									"parameters": [
-										"-Self.health",
-										"angle(midX, midY, Self.X, Self.Y)",
-										"100"
-									]
-								}
-							],
-							"sid": 130162962180731
 						}
 					]
+				},
+				{
+					"eventType": "comment",
+					"text": "Spawn a cannon"
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 557396729094321,
+							"parameters": {
+								"key": 67
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 372771758334227,
+							"parameters": {
+								"key": 16
+							}
+						}
+					],
+					"actions": [
+						{
+							"customAction": "spawn",
+							"objectClass": "Cannon",
+							"sid": 980165209322459
+						}
+					],
+					"sid": 264213000216261
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 938668550848062,
+							"parameters": {
+								"key": 86
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 847339282987362,
+							"parameters": {
+								"key": 16
+							}
+						},
+						{
+							"id": "for-each",
+							"objectClass": "System",
+							"sid": 536599084647986,
+							"parameters": {
+								"object": "Cannon"
+							}
+						}
+					],
+					"actions": [
+						{
+							"customAction": "attack",
+							"objectClass": "Cannon",
+							"sid": 325301765439203
+						}
+					],
+					"sid": 221296204502690
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 668470911214792,
+							"parameters": {
+								"key": 66
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 770261793672382,
+							"parameters": {
+								"key": 16
+							}
+						},
+						{
+							"id": "for-each",
+							"objectClass": "System",
+							"sid": 552984994037055,
+							"parameters": {
+								"object": "Cannon"
+							}
+						}
+					],
+					"actions": [
+						{
+							"customAction": "changeHealth",
+							"objectClass": "Cannon",
+							"sid": 262937148348851,
+							"parameters": [
+								"-Self.health",
+								"angle(midX, midY, Self.X, Self.Y)",
+								"100"
+							]
+						}
+					],
+					"sid": 189970971971740
 				},
 				{
 					"eventType": "comment",

@@ -248,6 +248,18 @@
 					"parameters": {
 						"object": "Item"
 					}
+				},
+				{
+					"id": "pick-nearestfurthest",
+					"objectClass": "Player",
+					"sid": 402822965854704,
+					"parameters": {
+						"which": "nearest",
+						"x": "Item.X",
+						"y": "Item.Y",
+						"z": "0",
+						"pick-all-tied": false
+					}
 				}
 			],
 			"actions": [],
@@ -259,7 +271,7 @@
 						{
 							"id": "compare-instance-variable",
 							"objectClass": "Item",
-							"sid": 427538744958743,
+							"sid": 133874364244721,
 							"parameters": {
 								"instance-variable": "isDestroyed",
 								"comparison": 0,
@@ -448,7 +460,7 @@
 						{
 							"id": "compare-instance-variable",
 							"objectClass": "Item",
-							"sid": 952078749089950,
+							"sid": 588267981704418,
 							"parameters": {
 								"instance-variable": "isDestroyed",
 								"comparison": 0,
@@ -616,7 +628,7 @@
 						{
 							"id": "compare-instance-variable",
 							"objectClass": "Item",
-							"sid": 182303237184185,
+							"sid": 457970283844298,
 							"parameters": {
 								"instance-variable": "isDestroyed",
 								"comparison": 0,

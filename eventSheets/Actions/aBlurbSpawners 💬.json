@@ -74,11 +74,12 @@
 								"child": "UI_BlurbSF",
 								"transform-x": false,
 								"transform-y": false,
+								"transform-z-elevation": false,
 								"transform-w": false,
 								"transform-h": false,
+								"transform-d": false,
 								"transform-a": false,
 								"transform-o": false,
-								"transform-z-elevation": false,
 								"transform-visibility": false,
 								"destroy-with-parent": false
 							}

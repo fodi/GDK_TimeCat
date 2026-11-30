@@ -1,0 +1,137 @@
+{
+	"name": "UI_Touch_Action",
+	"plugin-id": "Sprite",
+	"sid": 231367258987567,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"animations": {
+		"items": [
+			{
+				"frames": [
+					{
+						"width": 50,
+						"height": 50,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5662444,
+						"collisionPoly": {
+							"points": [
+								0.42,
+								0,
+								0.6000000000000001,
+								0,
+								0.8,
+								0.07999999999999993,
+								0.94,
+								0.22,
+								1,
+								0.42,
+								1,
+								0.6000000000000001,
+								0.94,
+								0.8,
+								0.8,
+								0.94,
+								0.6000000000000001,
+								1,
+								0.42,
+								1,
+								0.22,
+								0.94,
+								0.07999999999999993,
+								0.8,
+								0,
+								0.6000000000000001,
+								0,
+								0.42,
+								0.07999999999999993,
+								0.22,
+								0.22,
+								0.07999999999999993
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 735461133230684,
+				"name": "Default",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			},
+			{
+				"frames": [
+					{
+						"width": 50,
+						"height": 50,
+						"originX": 0.5,
+						"originY": 0.5,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 6654140,
+						"collisionPoly": {
+							"points": [
+								0.42,
+								0,
+								0.6000000000000001,
+								0,
+								0.8,
+								0.07999999999999993,
+								0.94,
+								0.22,
+								1,
+								0.42,
+								1,
+								0.6000000000000001,
+								0.94,
+								0.8,
+								0.8,
+								0.94,
+								0.6000000000000001,
+								1,
+								0.42,
+								1,
+								0.22,
+								0.94,
+								0.07999999999999993,
+								0.8,
+								0,
+								0.6000000000000001,
+								0,
+								0.42,
+								0.07999999999999993,
+								0.22,
+								0.22,
+								0.07999999999999993
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 912129641023012,
+				"name": "Aim",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 0
+			}
+		],
+		"subfolders": []
+	}
+}

@@ -231,6 +231,20 @@
 		},
 		{
 			"eventType": "comment",
+			"text": "Touch"
+		},
+		{
+			"eventType": "variable",
+			"name": "C_Touch_Duration_Short",
+			"type": "number",
+			"initialValue": "0.3",
+			"comment": "seconds",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 408824980737418
+		},
+		{
+			"eventType": "comment",
 			"text": "Wall"
 		},
 		{

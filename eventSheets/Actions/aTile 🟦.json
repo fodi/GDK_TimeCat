@@ -497,7 +497,9 @@
 											"parameters": {
 												"which": "nearest",
 												"x": "fTile.X",
-												"y": "fTile.Y"
+												"y": "fTile.Y",
+												"z": "0",
+												"pick-all-tied": false
 											}
 										}
 									],

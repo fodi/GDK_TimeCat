@@ -408,7 +408,7 @@
 						{
 							"id": "set-instvar-value",
 							"objectClass": "Item",
-							"sid": 770327229458635,
+							"sid": 271732473802789,
 							"parameters": {
 								"instance-variable": "isDestroyed",
 								"value": "YES"

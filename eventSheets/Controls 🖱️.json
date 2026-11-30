@@ -49,6 +49,11 @@
 					"id": "on-any-click",
 					"objectClass": "Mouse",
 					"sid": 212770313556119
+				},
+				{
+					"id": "on-tap",
+					"objectClass": "Touch",
+					"sid": 945816507826895
 				}
 			],
 			"actions": [

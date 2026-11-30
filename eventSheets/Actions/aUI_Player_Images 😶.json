@@ -44,7 +44,8 @@
 							"sid": 179296586008201,
 							"parameters": {
 								"which": "highest",
-								"instance-variable": "pairsFound"
+								"instance-variable": "pairsFound",
+								"pick-all-tied": false
 							}
 						}
 					],

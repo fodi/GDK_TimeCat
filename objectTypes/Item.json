@@ -4,15 +4,7 @@
 	"sid": 770033935898704,
 	"isGlobal": false,
 	"editorNewInstanceIsReplica": true,
-	"instanceVariables": [
-		{
-			"name": "isDestroyed",
-			"type": "number",
-			"desc": "",
-			"show": true,
-			"sid": 416980707214489
-		}
-	],
+	"instanceVariables": [],
 	"behaviorTypes": [
 		{
 			"behaviorId": "solid",

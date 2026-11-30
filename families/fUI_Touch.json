@@ -1,0 +1,27 @@
+{
+	"name": "fUI_Touch",
+	"plugin-id": "Sprite",
+	"sid": 915075418245456,
+	"instanceVariables": [
+		{
+			"name": "touchId",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 343950894334528
+		},
+		{
+			"name": "touchDuration",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 516156499530497
+		}
+	],
+	"behaviorTypes": [],
+	"effectTypes": [],
+	"members": [
+		"UI_Touch_Action",
+		"UI_Touch_Direction"
+	]
+}

@@ -1,6 +1,6 @@
 {
 	"projectFormatVersion": 1,
-	"savedWithRelease": 44902,
+	"savedWithRelease": 50604,
 	"name": "TimeCat",
 	"runtime": "c3",
 	"useWorker": "auto",
@@ -266,7 +266,9 @@
 					"UI_SVG",
 					"UI_MenuText",
 					"UI_Images",
-					"UI_Background"
+					"UI_Background",
+					"UI_Touch_Action",
+					"UI_Touch_Direction"
 				],
 				"subfolders": [],
 				"name": "UI"
@@ -344,7 +346,8 @@
 			"fCannon",
 			"f3DObstacles",
 			"fLights",
-			"fParticles"
+			"fParticles",
+			"fUI_Touch"
 		],
 		"subfolders": []
 	},
@@ -932,6 +935,30 @@
 					"icon-info": {
 						"purpose": "app-icon"
 					}
+				},
+				{
+					"name": "icon-128.png",
+					"type": "image/png",
+					"sid": 866099466617954,
+					"icon-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "icon-256.png",
+					"type": "image/png",
+					"sid": 140044327661294,
+					"icon-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "icon-512.png",
+					"type": "image/png",
+					"sid": 939260258789845,
+					"icon-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": []
@@ -1026,16 +1053,20 @@
 		"items": [],
 		"subfolders": []
 	},
+	"models3d": {
+		"items": [],
+		"subfolders": []
+	},
 	"properties": {
 		"description": "",
-		"version": "66",
+		"version": "67f",
 		"autoIncrementVersion": false,
-		"author": "Lasermagnet Games",
-		"authorEmail": "games@lasermagnet.com",
-		"authorWebsite": "https://lasermagnet.com",
-		"appId": "",
+		"author": "Gamedev Klub",
+		"authorEmail": "gamedevklub@fodi.be",
+		"authorWebsite": "https://gamedevklub.hu",
+		"appId": "hu.gamedevklub.games.timecat",
+		"saveLLMContextFile": true,
 		"pixelRounding": false,
-		"zAxisScale": "regular",
 		"fov": 0.7853981633974483,
 		"useLoaderLayout": false,
 		"fullscreenMode": "scale-outer",
@@ -1048,9 +1079,9 @@
 			0
 		],
 		"splashColor": [
-			1,
-			1,
-			1,
+			0,
+			0,
+			0,
 			0
 		],
 		"useThemeColor": false,
@@ -1061,10 +1092,11 @@
 			0
 		],
 		"orientations": "landscape",
-		"webgpu": "auto",
+		"webgpu": "no",
+		"multitexturing": "auto",
 		"gpuPreference": "high-performance",
-		"scriptsType": "module",
 		"framerateMode": "vsync",
+		"fixedFramerate": 30,
 		"sampling": "nearest",
 		"downscaling": "medium",
 		"renderingMode": "auto",
@@ -1074,10 +1106,12 @@
 		"maxSpriteSheetSize": 2048,
 		"loaderStyle": "progress",
 		"preloadSounds": true,
+		"uidAllocationMode": "increment",
+		"zAxisScale": "regular",
 		"cordovaiOSScheme": "app",
 		"cordovaAndroidScheme": "https",
 		"exportFileStructure": "folders",
-		"uidAllocationMode": "increment"
+		"scriptsType": "module"
 	},
 	"viewportWidth": 640,
 	"viewportHeight": 360,

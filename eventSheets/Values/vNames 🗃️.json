@@ -110,6 +110,26 @@
 			"sid": 943050264515622
 		},
 		{
+			"eventType": "variable",
+			"name": "ANIM_Default",
+			"type": "string",
+			"initialValue": "Default",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 486488495043006
+		},
+		{
+			"eventType": "variable",
+			"name": "ANIM_Aim",
+			"type": "string",
+			"initialValue": "Aim",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 988022698707208
+		},
+		{
 			"eventType": "comment",
 			"text": "Brushes"
 		},
@@ -318,6 +338,16 @@
 			"isStatic": false,
 			"isConstant": true,
 			"sid": 837236529339338
+		},
+		{
+			"eventType": "variable",
+			"name": "LAYER_UI_Touch",
+			"type": "string",
+			"initialValue": "UI_Touch",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 822797358581850
 		},
 		{
 			"eventType": "comment",

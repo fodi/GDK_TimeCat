@@ -52,6 +52,14 @@
 						"click-type": "clicked",
 						"object-clicked": "UI_MenuText"
 					}
+				},
+				{
+					"id": "on-tap-object",
+					"objectClass": "Touch",
+					"sid": 106555070344301,
+					"parameters": {
+						"object": "UI_MenuText"
+					}
 				}
 			],
 			"actions": [],
@@ -145,7 +153,8 @@
 					"sid": 151123183263788,
 					"disabled": true
 				}
-			]
+			],
+			"isOrBlock": true
 		},
 		{
 			"eventType": "block",
@@ -297,6 +306,14 @@
 						"click-type": "clicked",
 						"object-clicked": "UI_SVG"
 					}
+				},
+				{
+					"id": "on-tap-object",
+					"objectClass": "Touch",
+					"sid": 244498989094574,
+					"parameters": {
+						"object": "UI_SVG"
+					}
 				}
 			],
 			"actions": [],
@@ -329,7 +346,8 @@
 					],
 					"sid": 448708935333857
 				}
-			]
+			],
+			"isOrBlock": true
 		},
 		{
 			"eventType": "block",

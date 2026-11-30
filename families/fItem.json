@@ -30,6 +30,13 @@
 			"desc": "",
 			"show": false,
 			"sid": 292248555083151
+		},
+		{
+			"name": "isDestroyed",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 579911036609798
 		}
 	],
 	"behaviorTypes": [

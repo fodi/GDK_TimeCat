@@ -822,6 +822,67 @@
 					"sid": 389069425592050
 				}
 			]
+		},
+		{
+			"functionName": "restart",
+			"functionDescription": "",
+			"functionCategory": "",
+			"functionReturnType": "none",
+			"functionCopyPicked": false,
+			"functionIsAsync": false,
+			"functionParameters": [],
+			"eventType": "function-block",
+			"conditions": [],
+			"actions": [
+				{
+					"type": "comment",
+					"text": "Reset a few things"
+				},
+				{
+					"id": "reset-global-variables",
+					"objectClass": "System",
+					"sid": 156452554798401,
+					"parameters": {
+						"reset-static": false
+					}
+				},
+				{
+					"id": "stop-all-timers",
+					"objectClass": "GlobalTimer",
+					"sid": 897732364022021,
+					"behaviorType": "Timer"
+				},
+				{
+					"id": "set-layer-visible",
+					"objectClass": "System",
+					"sid": 365066797111555,
+					"parameters": {
+						"layer": "LAYER_UI_GameOver",
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-time-scale",
+					"objectClass": "System",
+					"sid": 899307758586562,
+					"parameters": {
+						"time-scale": "1"
+					}
+				},
+				{
+					"type": "comment",
+					"text": "Exit to menu"
+				},
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 420948035366144,
+					"parameters": {
+						"layout": "Menu"
+					}
+				}
+			],
+			"sid": 435347023240516
 		}
 	],
 	"sid": 849818322627845

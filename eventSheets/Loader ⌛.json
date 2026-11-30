@@ -188,7 +188,9 @@
 							"sid": 931173093575681,
 							"parameters": {
 								"tag": "FILE_Rules",
-								"file": "original.json"
+								"file": {
+									"path": "original.json"
+								}
 							}
 						},
 						{
