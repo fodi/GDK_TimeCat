@@ -1009,6 +1009,22 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "gamedev-klub-logo-vector.svg",
+					"type": "image/svg+xml",
+					"sid": 379998393163618,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "gamedev-klub-logo-vector-transparent.svg",
+					"type": "image/svg+xml",
+					"sid": 378481675459314,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": []
@@ -1029,7 +1045,7 @@
 	},
 	"properties": {
 		"description": "",
-		"version": "61",
+		"version": "62b",
 		"autoIncrementVersion": false,
 		"author": "Lasermagnet Games",
 		"authorEmail": "games@lasermagnet.com",
@@ -1039,7 +1055,7 @@
 		"zAxisScale": "regular",
 		"fov": 0.7853981633974483,
 		"useLoaderLayout": false,
-		"fullscreenMode": "scale-outer",
+		"fullscreenMode": "letterbox-scale",
 		"fullscreenQuality": "high",
 		"viewportFit": "auto",
 		"backgroundColor": [

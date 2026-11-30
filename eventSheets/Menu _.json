@@ -118,6 +118,7 @@
 					"id": "set-instvar-value",
 					"objectClass": "UI_MenuText",
 					"sid": 412972175865862,
+					"disabled": true,
 					"parameters": {
 						"instance-variable": "initX",
 						"value": "Self.X"
@@ -127,6 +128,7 @@
 					"id": "set-instvar-value",
 					"objectClass": "UI_MenuText",
 					"sid": 160689046620740,
+					"disabled": true,
 					"parameters": {
 						"instance-variable": "initY",
 						"value": "Self.Y"
@@ -140,6 +142,7 @@
 					"id": "set-position",
 					"objectClass": "UI_MenuText",
 					"sid": 227453733898945,
+					"disabled": true,
 					"parameters": {
 						"x": "C_menuItemsMidX + cos(angle(C_menuItemsMidX, C_menuItemsMidY, Self.X, Self.Y)) * 400",
 						"y": "C_menuItemsMidY + sin(angle(C_menuItemsMidX, C_menuItemsMidY, Self.X, Self.Y)) * 400"
@@ -172,7 +175,8 @@
 							}
 						}
 					],
-					"sid": 216319101721200
+					"sid": 216319101721200,
+					"disabled": true
 				},
 				{
 					"eventType": "block",
@@ -208,7 +212,8 @@
 							}
 						}
 					],
-					"sid": 278352261710542
+					"sid": 278352261710542,
+					"disabled": true
 				},
 				{
 					"eventType": "block",
@@ -244,7 +249,8 @@
 							}
 						}
 					],
-					"sid": 840681924857557
+					"sid": 840681924857557,
+					"disabled": true
 				},
 				{
 					"eventType": "comment",

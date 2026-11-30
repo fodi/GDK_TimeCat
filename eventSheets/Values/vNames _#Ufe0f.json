@@ -335,6 +335,20 @@
 		},
 		{
 			"eventType": "comment",
+			"text": "Layouts"
+		},
+		{
+			"eventType": "variable",
+			"name": "LAYOUT_Level",
+			"type": "string",
+			"initialValue": "Level",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 205602333579552
+		},
+		{
+			"eventType": "comment",
 			"text": "Loops"
 		},
 		{
@@ -808,6 +822,66 @@
 			"isStatic": false,
 			"isConstant": true,
 			"sid": 383731448807114
+		},
+		{
+			"eventType": "variable",
+			"name": "ROLE_Controls",
+			"type": "string",
+			"initialValue": "Controls",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 491792210200292
+		},
+		{
+			"eventType": "variable",
+			"name": "ROLE_Credits",
+			"type": "string",
+			"initialValue": "Credits",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 942376782522545
+		},
+		{
+			"eventType": "variable",
+			"name": "ROLE_Exit",
+			"type": "string",
+			"initialValue": "Exit",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 378131645976504
+		},
+		{
+			"eventType": "variable",
+			"name": "ROLE_Settings",
+			"type": "string",
+			"initialValue": "Settings",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 805694012789453
+		},
+		{
+			"eventType": "variable",
+			"name": "ROLE_Start",
+			"type": "string",
+			"initialValue": "Start",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 573871272122592
+		},
+		{
+			"eventType": "variable",
+			"name": "ROLE_AuthorLogo",
+			"type": "string",
+			"initialValue": "AuthorLogo",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 339226896632115
 		},
 		{
 			"eventType": "comment",
@@ -1348,60 +1422,6 @@
 			"isStatic": false,
 			"isConstant": true,
 			"sid": 221134702150182
-		},
-		{
-			"eventType": "comment",
-			"text": "Words"
-		},
-		{
-			"eventType": "variable",
-			"name": "ROLE_Controls",
-			"type": "string",
-			"initialValue": "Controls",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 585665844570081
-		},
-		{
-			"eventType": "variable",
-			"name": "ROLE_Credits",
-			"type": "string",
-			"initialValue": "Credits",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 626379483745859
-		},
-		{
-			"eventType": "variable",
-			"name": "ROLE_Exit",
-			"type": "string",
-			"initialValue": "Exit",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 213573742934084
-		},
-		{
-			"eventType": "variable",
-			"name": "ROLE_Settings",
-			"type": "string",
-			"initialValue": "Settings",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 451001544961786
-		},
-		{
-			"eventType": "variable",
-			"name": "ROLE_Start",
-			"type": "string",
-			"initialValue": "Start",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 968759973856903
 		}
 	],
 	"sid": 359473117755789

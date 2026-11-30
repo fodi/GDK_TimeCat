@@ -739,6 +739,107 @@
 					]
 				}
 			]
+		},
+		{
+			"functionName": "toggleFullscreen",
+			"functionDescription": "",
+			"functionCategory": "",
+			"functionReturnType": "none",
+			"functionCopyPicked": false,
+			"functionIsAsync": false,
+			"functionParameters": [],
+			"eventType": "function-block",
+			"conditions": [],
+			"actions": [
+				{
+					"type": "comment",
+					"text": "Toggle between fullscreen and windowed mode"
+				}
+			],
+			"sid": 886938183459389,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-fullscreen",
+							"objectClass": "Browser",
+							"sid": 673139129491414
+						}
+					],
+					"actions": [
+						{
+							"id": "cancel-fullscreen",
+							"objectClass": "Browser",
+							"sid": 460028958641810
+						}
+					],
+					"sid": 783256117940843
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "else",
+							"objectClass": "System",
+							"sid": 240506212898677
+						}
+					],
+					"actions": [],
+					"sid": 678419407173315,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 683676439232183,
+									"parameters": {
+										"variable": "LAYOUT_Level",
+										"comparison": 0,
+										"value": "LayoutName"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "request-fullscreen",
+									"objectClass": "Browser",
+									"sid": 220910356969051,
+									"parameters": {
+										"mode": "stretch-scale-outer",
+										"navigation-ui": "hide"
+									}
+								}
+							],
+							"sid": 172817379704681
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "else",
+									"objectClass": "System",
+									"sid": 717494165033384
+								}
+							],
+							"actions": [
+								{
+									"id": "request-fullscreen",
+									"objectClass": "Browser",
+									"sid": 141559605956664,
+									"parameters": {
+										"mode": "stretch-letterbox-scale",
+										"navigation-ui": "hide"
+									}
+								}
+							],
+							"sid": 326525705528671
+						}
+					]
+				}
+			]
 		}
 	],
 	"sid": 849818322627845

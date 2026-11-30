@@ -16,7 +16,9 @@
 					"uid": 59,
 					"sid": 621476235698241,
 					"tags": "",
-					"instanceVariables": {},
+					"instanceVariables": {
+						"role": ""
+					},
 					"behaviors": {},
 					"instanceFolderItem": {
 						"sid": 621476235698241,
