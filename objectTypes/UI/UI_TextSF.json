@@ -32,6 +32,11 @@
 			"behaviorId": "Anchor",
 			"name": "Anchor",
 			"sid": 812149356973693
+		},
+		{
+			"behaviorId": "Sin",
+			"name": "Sine",
+			"sid": 323024137704742
 		}
 	],
 	"effectTypes": [],

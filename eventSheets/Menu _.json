@@ -2,28 +2,12 @@
 	"name": "Menu 📚",
 	"events": [
 		{
+			"eventType": "comment",
+			"text": "todo cleanup!!!"
+		},
+		{
 			"eventType": "include",
 			"includeSheet": "eInput_Global 🔘"
-		},
-		{
-			"eventType": "variable",
-			"name": "C_menuItemsMidX",
-			"type": "number",
-			"initialValue": "192",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 782831195298218
-		},
-		{
-			"eventType": "variable",
-			"name": "C_menuItemsMidY",
-			"type": "number",
-			"initialValue": "220",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 263688905889601
 		},
 		{
 			"eventType": "block",
@@ -31,88 +15,34 @@
 				{
 					"id": "on-start-of-layout",
 					"objectClass": "System",
-					"sid": 773106314372003
+					"sid": 812795638912616
 				}
 			],
 			"actions": [
 				{
-					"id": "scroll-to-position",
-					"objectClass": "System",
-					"sid": 496016728585450,
+					"id": "tween-one-property",
+					"objectClass": "UI_Background",
+					"sid": 907785884674652,
+					"behaviorType": "Tween",
 					"parameters": {
-						"x": "LayoutWidth * 0.5",
-						"y": "LayoutHeight * 0.5"
+						"tags": "\"\"",
+						"property": "offsetY",
+						"end-value": "0",
+						"time": "15",
+						"ease": "noease",
+						"destroy-on-complete": "no",
+						"loop": "yes",
+						"ping-pong": "no",
+						"repeat-count": "1"
 					}
-				}
-			],
-			"sid": 375259258150390,
-			"children": [
-				{
-					"eventType": "script",
-					"language": "javascript",
-					"script": [
-						"const paramsString = window.location.search",
-						"const searchParams = new URLSearchParams(paramsString)",
-						"console.log(searchParams)",
-						"runtime.objects.jOverrides.getFirstInstance().setJsonDataCopy(Object.fromEntries(searchParams))"
-					]
 				},
 				{
-					"eventType": "block",
-					"conditions": [],
-					"actions": [
-						{
-							"id": "log",
-							"objectClass": "Browser",
-							"sid": 138455190505938,
-							"parameters": {
-								"type": "log",
-								"message": "\"URL params: \" & jOverrides.ToBeautifiedString"
-							}
-						},
-						{
-							"id": "request-project-file",
-							"objectClass": "AJAX",
-							"sid": 208937577866667,
-							"parameters": {
-								"tag": "FILE_Rules",
-								"file": "original.json"
-							}
-						},
-						{
-							"id": "wait-for-previous-actions",
-							"objectClass": "System",
-							"sid": 650912336993774
-						},
-						{
-							"id": "parse",
-							"objectClass": "jRules",
-							"sid": 981808967733227,
-							"parameters": {
-								"data": "AJAX.LastData"
-							}
-						},
-						{
-							"id": "tween-one-property",
-							"objectClass": "UI_Background",
-							"sid": 988976276708300,
-							"behaviorType": "Tween",
-							"parameters": {
-								"tags": "\"\"",
-								"property": "offsetY",
-								"end-value": "0",
-								"time": "15",
-								"ease": "noease",
-								"destroy-on-complete": "no",
-								"loop": "yes",
-								"ping-pong": "no",
-								"repeat-count": "1"
-							}
-						}
-					],
-					"sid": 109565956019444
+					"customAction": "init",
+					"objectClass": "UI_TextSF",
+					"sid": 182652195208362
 				}
-			]
+			],
+			"sid": 606716181679559
 		},
 		{
 			"eventType": "block",
@@ -251,6 +181,14 @@
 				{
 					"id": "on-key-pressed",
 					"objectClass": "Keyboard",
+					"sid": 697622389915494,
+					"parameters": {
+						"key": 83
+					}
+				},
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
 					"sid": 110626778659553,
 					"parameters": {
 						"key": 96
@@ -304,6 +242,67 @@
 				}
 			],
 			"sid": 384572606748455,
+			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-key-pressed",
+					"objectClass": "Keyboard",
+					"sid": 514611367635853,
+					"parameters": {
+						"key": 67
+					}
+				},
+				{
+					"id": "on-button-pressed",
+					"objectClass": "Gamepad",
+					"sid": 232673804040184,
+					"parameters": {
+						"gamepad": "0",
+						"button": "button-b"
+					}
+				},
+				{
+					"id": "on-button-pressed",
+					"objectClass": "Gamepad",
+					"sid": 166920955743040,
+					"parameters": {
+						"gamepad": "1",
+						"button": "button-b"
+					}
+				},
+				{
+					"id": "on-button-pressed",
+					"objectClass": "Gamepad",
+					"sid": 569932732334083,
+					"parameters": {
+						"gamepad": "2",
+						"button": "button-b"
+					}
+				},
+				{
+					"id": "on-button-pressed",
+					"objectClass": "Gamepad",
+					"sid": 480499245351586,
+					"parameters": {
+						"gamepad": "3",
+						"button": "button-b"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 979835900754377,
+					"parameters": {
+						"layout": "Controls"
+					}
+				}
+			],
+			"sid": 215368485465178,
 			"isOrBlock": true
 		},
 		{

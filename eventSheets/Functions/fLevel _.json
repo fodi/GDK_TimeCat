@@ -746,6 +746,73 @@
 					]
 				}
 			]
+		},
+		{
+			"functionName": "reloadWithOverride",
+			"functionDescription": "",
+			"functionCategory": "",
+			"functionReturnType": "none",
+			"functionCopyPicked": false,
+			"functionIsAsync": false,
+			"functionParameters": [
+				{
+					"name": "override",
+					"type": "string",
+					"initialValue": "",
+					"comment": "",
+					"sid": 755237204415291
+				}
+			],
+			"eventType": "function-block",
+			"conditions": [],
+			"actions": [],
+			"sid": 368824658144088,
+			"children": [
+				{
+					"eventType": "variable",
+					"name": "redirectURL",
+					"type": "string",
+					"initialValue": "",
+					"comment": "",
+					"isStatic": false,
+					"isConstant": false,
+					"sid": 361276902281431
+				},
+				{
+					"eventType": "block",
+					"conditions": [],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 513702590684578,
+							"parameters": {
+								"variable": "redirectURL",
+								"value": "Browser.Protocol & \"//\" & Browser.Domain & Browser.PathName & \"?override=\" & override"
+							}
+						},
+						{
+							"id": "log",
+							"objectClass": "Browser",
+							"sid": 737068741478057,
+							"parameters": {
+								"type": "log",
+								"message": "\"Redirecting to \" & redirectURL"
+							}
+						},
+						{
+							"id": "go-to-url",
+							"objectClass": "Browser",
+							"sid": 558359981505984,
+							"parameters": {
+								"url": "redirectURL",
+								"target": "self"
+							}
+						}
+					],
+					"sid": 389069425592050
+				}
+			]
 		}
 	],
 	"sid": 849818322627845

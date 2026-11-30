@@ -2577,6 +2577,56 @@
 			"isActiveOnStart": true,
 			"children": [
 				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 521115578256769,
+							"parameters": {
+								"key": 33
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "add-to-instvar",
+							"objectClass": "CameraHelper",
+							"sid": 676754955293928,
+							"parameters": {
+								"instance-variable": "R_FieldOfView",
+								"value": "1"
+							}
+						}
+					],
+					"sid": 312516117171678
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 960177146806746,
+							"parameters": {
+								"key": 34
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "subtract-from-instvar",
+							"objectClass": "CameraHelper",
+							"sid": 908510712586029,
+							"parameters": {
+								"instance-variable": "R_FieldOfView",
+								"value": "1"
+							}
+						}
+					],
+					"sid": 242155062461454
+				},
+				{
 					"eventType": "comment",
 					"text": "Preview-only stuff"
 				},
@@ -2592,88 +2642,6 @@
 					"actions": [],
 					"sid": 879481860914955,
 					"children": [
-						{
-							"eventType": "block",
-							"conditions": [
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 654536230779235,
-									"parameters": {
-										"key": 49
-									}
-								},
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 853723760721594,
-									"parameters": {
-										"key": 50
-									}
-								},
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 610121553001513,
-									"parameters": {
-										"key": 51
-									}
-								},
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 724239421895454,
-									"parameters": {
-										"key": 52
-									}
-								},
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 530126574545814,
-									"parameters": {
-										"key": 53
-									}
-								},
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 953677772596439,
-									"parameters": {
-										"key": 54
-									}
-								},
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 906806389560755,
-									"parameters": {
-										"key": 55
-									}
-								},
-								{
-									"id": "on-key-pressed",
-									"objectClass": "Keyboard",
-									"sid": 621047279471106,
-									"parameters": {
-										"key": 56
-									}
-								}
-							],
-							"actions": [
-								{
-									"customAction": "spawn",
-									"objectClass": "Player",
-									"sid": 430038413023275,
-									"parameters": [
-										"int(Keyboard.TypedKey)"
-									]
-								}
-							],
-							"sid": 372582113543257,
-							"disabled": true,
-							"isOrBlock": true
-						},
 						{
 							"eventType": "comment",
 							"text": "Kill a random player"

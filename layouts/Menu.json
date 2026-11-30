@@ -80,10 +80,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 473,
-						"y": 181,
-						"width": 185.99999999999997,
-						"height": 253,
+						"x": 173,
+						"y": 176,
+						"width": 215,
+						"height": 292,
 						"originX": 0.5,
 						"originY": 0.49426605504587157,
 						"color": [
@@ -136,7 +136,7 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 0,
-								"magnitude": 5,
+								"magnitude": 3,
 								"magnitude-random": 0,
 								"enabled": true,
 								"live-preview": false
@@ -150,7 +150,7 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 8,
-								"magnitude": 10,
+								"magnitude": 8,
 								"magnitude-random": 0,
 								"enabled": true,
 								"live-preview": false
@@ -164,7 +164,7 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 8,
-								"magnitude": 10,
+								"magnitude": 8,
 								"magnitude-random": 0,
 								"enabled": true,
 								"live-preview": false
@@ -176,6 +176,51 @@
 							}
 						}
 					},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 76,
+						"children": [
+							{
+								"uid": 93,
+								"flags": {
+									"x": true,
+									"y": true,
+									"z": true,
+									"w": false,
+									"h": false,
+									"a": true,
+									"o": false,
+									"v": false,
+									"d": true,
+									"sm": "normal"
+								}
+							}
+						],
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": true,
+							"w": true,
+							"h": true,
+							"a": true,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 608114597664017,
 						"expanded": true
@@ -183,7 +228,7 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 170,
+						"x": 454,
 						"y": 60,
 						"width": 300,
 						"height": 110,
@@ -202,7 +247,7 @@
 				{
 					"type": "UI_MenuText",
 					"properties": {
-						"text": "[outlineback=white][lineThickness=5][color=#d1030a]Play",
+						"text": "[outlineback=white][lineThickness=5][color=#2baf2b]Start",
 						"enable-bbcode": true,
 						"font": "PilkiusRomeus-YwDL",
 						"size": 25,
@@ -239,9 +284,9 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 6,
-								"magnitude": 2,
+								"magnitude": 4,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -251,11 +296,11 @@
 								"wave": "sine",
 								"period": 10,
 								"period-random": 0,
-								"period-offset": 10,
-								"period-offset-random": 0,
-								"magnitude": 4,
+								"period-offset": 0,
+								"period-offset-random": 10,
+								"magnitude": 8,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -267,9 +312,9 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 10,
-								"magnitude": 4,
+								"magnitude": 2,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -286,10 +331,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 170.5,
-						"y": 142,
-						"width": 101,
-						"height": 64,
+						"x": 455,
+						"y": 162,
+						"width": 129,
+						"height": 82,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -305,7 +350,7 @@
 				{
 					"type": "UI_MenuText",
 					"properties": {
-						"text": "[outlineback=white][lineThickness=5][color=#9c27b0]Controls",
+						"text": "[outlineback=white][lineThickness=5][color=#0073d1]Controls",
 						"enable-bbcode": true,
 						"font": "PilkiusRomeus-YwDL",
 						"size": 25,
@@ -342,9 +387,9 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 6,
-								"magnitude": 2,
+								"magnitude": 4,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -354,11 +399,11 @@
 								"wave": "sine",
 								"period": 10,
 								"period-random": 0,
-								"period-offset": 10,
-								"period-offset-random": 0,
-								"magnitude": 4,
+								"period-offset": 0,
+								"period-offset-random": 10,
+								"magnitude": 8,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -370,9 +415,9 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 10,
-								"magnitude": 4,
+								"magnitude": 2,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -389,8 +434,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 169.5,
-						"y": 198,
+						"x": 454,
+						"y": 228,
 						"width": 153,
 						"height": 64,
 						"originX": 0.5,
@@ -447,7 +492,7 @@
 								"period-offset-random": 6,
 								"magnitude": 2,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -459,9 +504,9 @@
 								"period-random": 0,
 								"period-offset": 10,
 								"period-offset-random": 0,
-								"magnitude": 4,
+								"magnitude": 8,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -473,9 +518,9 @@
 								"period-random": 0,
 								"period-offset": 0,
 								"period-offset-random": 10,
-								"magnitude": 4,
+								"magnitude": 2,
 								"magnitude-random": 0,
-								"enabled": true,
+								"enabled": false,
 								"live-preview": false
 							}
 						},
@@ -493,7 +538,7 @@
 					"locked": false,
 					"world": {
 						"x": 170,
-						"y": 254,
+						"y": -1127,
 						"width": 141,
 						"height": 64,
 						"originX": 0.5,
@@ -529,8 +574,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 170,
-						"y": 317,
+						"x": 454,
+						"y": 302,
 						"width": 90,
 						"height": 47,
 						"originX": 0.5,
@@ -785,7 +830,7 @@
 						"scale": 0.35,
 						"character-spacing": 0,
 						"line-height": 0,
-						"horizontal-alignment": "right",
+						"horizontal-alignment": "left",
 						"vertical-alignment": "bottom",
 						"wrapping": "word",
 						"initially-visible": true,
@@ -808,6 +853,20 @@
 								"right-edge": "none",
 								"bottom-edge": "none",
 								"enabled": false
+							}
+						},
+						"Sine": {
+							"properties": {
+								"movement": "horizontal",
+								"wave": "sine",
+								"period": 4,
+								"period-random": 0,
+								"period-offset": 0,
+								"period-offset-random": 0,
+								"magnitude": 50,
+								"magnitude-random": 0,
+								"enabled": false,
+								"live-preview": false
 							}
 						}
 					},
@@ -846,12 +905,218 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 325,
-						"y": 329,
+						"x": 4,
+						"y": 333,
 						"width": 307,
 						"height": 23,
 						"originX": 0,
 						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "UI_TextSF",
+					"properties": {
+						"text": "TimeCat",
+						"enable-bbcode": false,
+						"character-width": 30,
+						"character-height": 30,
+						"character-set": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZÍÉÁŰŐÚÖÜÓ[\\]^_`abcdefghijklmnopqrstuvwxyzíéáűőúöüó{|}~Ä«»Ł",
+						"spacing-data": "[[12,\" \"],[24,\"!\\\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZÍÉÁÚÓÚÖÜÓ[\\]^_`abcdefghijklmnopqrstuvwxyzíéáúóúöüó{|}~Ä«»\"],[15,\"Ł\"]]",
+						"scale": 0.6,
+						"character-spacing": 0,
+						"line-height": 1,
+						"horizontal-alignment": "center",
+						"vertical-alignment": "center",
+						"wrapping": "word",
+						"initially-visible": true,
+						"origin": "top",
+						"read-aloud": false
+					},
+					"uid": 93,
+					"sid": 506742374890421,
+					"tags": "",
+					"instanceVariables": {
+						"role": "Title",
+						"paramNumber": 0,
+						"paramString": ""
+					},
+					"behaviors": {
+						"Anchor": {
+							"properties": {
+								"left-edge": "none",
+								"top-edge": "none",
+								"right-edge": "none",
+								"bottom-edge": "none",
+								"enabled": false
+							}
+						},
+						"Sine": {
+							"properties": {
+								"movement": "angle",
+								"wave": "sine",
+								"period": 8,
+								"period-random": 0,
+								"period-offset": 0,
+								"period-offset-random": 0,
+								"magnitude": 5,
+								"magnitude-random": 0,
+								"enabled": true,
+								"live-preview": false
+							}
+						}
+					},
+					"sceneGraphData": {
+						"parent-uid": 76,
+						"uid": 93,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": true,
+							"w": false,
+							"h": false,
+							"a": true,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 506742374890421,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 454.5,
+						"y": 82,
+						"width": 300,
+						"height": 40,
+						"originX": 0.5,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 6.2342610324586305,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "UI_MenuText",
+					"properties": {
+						"text": "Made in Békéscsaba",
+						"enable-bbcode": true,
+						"font": "PilkiusRomeus-YwDL",
+						"size": 11,
+						"line-height": 0,
+						"bold": false,
+						"italic": false,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"horizontal-alignment": "center",
+						"vertical-alignment": "center",
+						"wrapping": "word",
+						"text-direction": "ltr",
+						"icon-set": -1,
+						"initially-visible": true,
+						"origin": "center",
+						"read-aloud": false
+					},
+					"uid": 94,
+					"sid": 315993008832853,
+					"tags": "",
+					"instanceVariables": {
+						"role": ""
+					},
+					"behaviors": {
+						"SineRotation": {
+							"properties": {
+								"movement": "angle",
+								"wave": "sine",
+								"period": 6,
+								"period-random": 0,
+								"period-offset": 0,
+								"period-offset-random": 6,
+								"magnitude": 2,
+								"magnitude-random": 0,
+								"enabled": false,
+								"live-preview": false
+							}
+						},
+						"SineX": {
+							"properties": {
+								"movement": "horizontal",
+								"wave": "sine",
+								"period": 10,
+								"period-random": 0,
+								"period-offset": 10,
+								"period-offset-random": 0,
+								"magnitude": 8,
+								"magnitude-random": 0,
+								"enabled": false,
+								"live-preview": false
+							}
+						},
+						"SineY": {
+							"properties": {
+								"movement": "vertical",
+								"wave": "sine",
+								"period": 8,
+								"period-random": 0,
+								"period-offset": 0,
+								"period-offset-random": 10,
+								"magnitude": 2,
+								"magnitude-random": 0,
+								"enabled": false,
+								"live-preview": false
+							}
+						},
+						"Tween": {
+							"properties": {
+								"enabled": false
+							}
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 315993008832853,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 454,
+						"y": 336,
+						"width": 140,
+						"height": 30,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,

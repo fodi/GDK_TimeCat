@@ -1,0 +1,10 @@
+{
+	"title": "UltraWide",
+	"cols": 32,
+	"rows": 8,
+	"gap_percent": 10,
+
+	"pl_health": 60,
+	"pl_heal_pair": 8,
+	"pl_heal_item": 22
+}

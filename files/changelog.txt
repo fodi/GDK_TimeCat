@@ -1,3 +1,7 @@
+# build 64
+- support for default & URL parameter based override
+- new overrides
+
 # build 63
 - added this changelog
 - revised menu

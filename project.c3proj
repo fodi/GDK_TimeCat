@@ -384,6 +384,7 @@
 	},
 	"layouts": {
 		"items": [
+			"Loader",
 			"Menu",
 			"Controls",
 			"Level",
@@ -395,7 +396,8 @@
 		"items": [
 			"Level 🗺️",
 			"Controls 🖱️",
-			"Menu 📚"
+			"Menu 📚",
+			"Loader ⌛"
 		],
 		"subfolders": [
 			{
@@ -1003,31 +1005,46 @@
 					}
 				},
 				{
-					"name": "controller-scheme.svg",
-					"type": "image/svg+xml",
-					"sid": 501301344993051,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
-					"name": "gdk-logo.svg",
-					"type": "image/svg+xml",
-					"sid": 378481675459314,
-					"file-info": {
-						"purpose": "none"
-					}
-				},
-				{
 					"name": "changelog.txt",
 					"type": "text/plain",
 					"sid": 963900332325045,
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "ultrawide.json",
+					"type": "application/json",
+					"sid": 420883892664723,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
-			"subfolders": []
+			"subfolders": [
+				{
+					"items": [
+						{
+							"name": "controller-scheme.svg",
+							"type": "image/svg+xml",
+							"sid": 501301344993051,
+							"file-info": {
+								"purpose": "none"
+							}
+						},
+						{
+							"name": "gdk-logo.svg",
+							"type": "image/svg+xml",
+							"sid": 378481675459314,
+							"file-info": {
+								"purpose": "none"
+							}
+						}
+					],
+					"subfolders": [],
+					"name": "SVG"
+				}
+			]
 		}
 	},
 	"timelines": {
@@ -1045,7 +1062,7 @@
 	},
 	"properties": {
 		"description": "",
-		"version": "63f",
+		"version": "64h",
 		"autoIncrementVersion": false,
 		"author": "Lasermagnet Games",
 		"authorEmail": "games@lasermagnet.com",
@@ -1098,5 +1115,5 @@
 	},
 	"viewportWidth": 640,
 	"viewportHeight": 360,
-	"firstLayout": "Menu"
+	"firstLayout": "Loader"
 }

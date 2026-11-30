@@ -1,6 +1,6 @@
 {
-	"title": "TimeCat Horizontal",
-	"cols": 12,
-	"rows": 6,
-	"gap_percent": 20
+	"title": "Horizontal",
+	"cols": 26,
+	"rows": 7,
+	"gap_percent": 10
 }

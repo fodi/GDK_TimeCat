@@ -7,6 +7,16 @@
 		},
 		{
 			"eventType": "variable",
+			"name": "R_Level_Override",
+			"type": "string",
+			"initialValue": "",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 419140917988503
+		},
+		{
+			"eventType": "variable",
 			"name": "R_Level_Columns",
 			"type": "number",
 			"initialValue": "0",

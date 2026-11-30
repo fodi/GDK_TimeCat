@@ -490,9 +490,9 @@
 								{
 									"id": "set-field-of-view",
 									"objectClass": "3DCamera",
-									"sid": 390050188321812,
+									"sid": 333933149868922,
 									"parameters": {
-										"fov": "CameraHelper.R_FieldOfView"
+										"fov": "Functions.expDecay(3DCamera.FieldOfView, CameraHelper.R_FieldOfView, 2)"
 									}
 								}
 							],

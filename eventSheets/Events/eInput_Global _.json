@@ -85,6 +85,215 @@
 				}
 			],
 			"sid": 998626234078314
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "Kiosk stuff",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 715496631610134,
+							"parameters": {
+								"key": 48
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 353194573988642,
+							"parameters": {
+								"key": 17
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 762987626232315,
+							"parameters": {
+								"key": 16
+							}
+						}
+					],
+					"actions": [
+						{
+							"callFunction": "reloadWithOverride",
+							"sid": 223670370697361,
+							"parameters": [
+								"EMPTY"
+							]
+						}
+					],
+					"sid": 434253822407957
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 627118330634627,
+							"parameters": {
+								"key": 49
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 682966652482948,
+							"parameters": {
+								"key": 17
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 931945711385622,
+							"parameters": {
+								"key": 16
+							}
+						}
+					],
+					"actions": [
+						{
+							"callFunction": "reloadWithOverride",
+							"sid": 974504655004344,
+							"parameters": [
+								"\"chill4x4\""
+							]
+						}
+					],
+					"sid": 647348372411468
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 811919409065145,
+							"parameters": {
+								"key": 50
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 878623598236156,
+							"parameters": {
+								"key": 17
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 459252056455906,
+							"parameters": {
+								"key": 16
+							}
+						}
+					],
+					"actions": [
+						{
+							"callFunction": "reloadWithOverride",
+							"sid": 154711007850725,
+							"parameters": [
+								"\"chill8x8\""
+							]
+						}
+					],
+					"sid": 456762749593526
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 101012086653220,
+							"parameters": {
+								"key": 51
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 942939022214230,
+							"parameters": {
+								"key": 17
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 567678721187566,
+							"parameters": {
+								"key": 16
+							}
+						}
+					],
+					"actions": [
+						{
+							"callFunction": "reloadWithOverride",
+							"sid": 500957367045932,
+							"parameters": [
+								"\"horizontal\""
+							]
+						}
+					],
+					"sid": 977162872465987
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-pressed",
+							"objectClass": "Keyboard",
+							"sid": 461076065553623,
+							"parameters": {
+								"key": 52
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 777527669775536,
+							"parameters": {
+								"key": 17
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 636001936160878,
+							"parameters": {
+								"key": 16
+							}
+						}
+					],
+					"actions": [
+						{
+							"callFunction": "reloadWithOverride",
+							"sid": 929295194188068,
+							"parameters": [
+								"\"ultrawide\""
+							]
+						}
+					],
+					"sid": 494508292024423
+				}
+			],
+			"sid": 729847740786415
+		},
+		{
+			"eventType": "comment",
+			"text": "todo_remove?"
 		}
 	],
 	"sid": 489983609112987
