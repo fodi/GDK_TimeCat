@@ -557,6 +557,15 @@
 														"instance-variable": "IN_Move_Angle",
 														"value": "angle(0, 0, Player.IN_Right - Player.IN_Left, Player.IN_Down - Player.IN_Up)"
 													}
+												},
+												{
+													"id": "set-instvar-value",
+													"objectClass": "Player",
+													"sid": 477467130869169,
+													"parameters": {
+														"instance-variable": "IN_Aim_Angle",
+														"value": "Self.IN_Move_Angle"
+													}
 												}
 											],
 											"sid": 201447142053360,

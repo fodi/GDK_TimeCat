@@ -1,0 +1,242 @@
+# build 63
+- added this changelog
+- revised menu
+- projectiles get destroyed when hitting dead players (instead of bouncing off)
+- projectiles that were recently (within 0.5s) spawn by cannons are immediately destroyed by items or if their parent cannon is destroyed
+- bugfix: mouse aim was disabled
+- bugfix: pressing aim on the keyboard set the aim angle to 0 degrees
+
+# build 62
+- added decorations (new assets)
+
+# build 61
+- changed symbol fade out tween
+- projectile impact (bounce/destruction) particle effect
+- dead players continue to deflect projectiles
+- bugfix: alert icon above player was always red
+- dead cannon textures
+
+# build 60
+- függetlenített inputok: max 4 gamepad, max 2 billentyűzet, max 1 egér
+
+# build 59
+- beviteli módtól függetlenül az első csatlakozó játékos lesz a piros, második a zöld, harmadik a sárga, negyedik a lila
+
+# build 58
+- cannon knockback & 3d "particles" flying out when destroyed
+
+# build 57
+- refeactoring, code cleanup, added comments
+- új tile kijelölés effekt: a kör alakú animált cucc helyett körvonal
+
+# build 56
+- menü képernyő
+
+# build 55
+- JAVÍTVA (build 55b): ha felveszel egy itemet és nem eldobod, hanem hozzáérinted egy másik játékoshoz akkor az árnyéka ugyanúgy marad mintha a kezünkben lenne
+- JAVÍTVA (build 55b): ha eledobod az itemet valakira akkor az árnyék ott marad ahol a playert eltalálták és arról az árnyékról lepattanhatnak más eldobott itemek
+
+# build 54
+- refaktor / kód takarítás
+- konfiggal ki/be kapcsolható a kamera forgás (alapból kikapcsolva) és mozgás (alapból bekapcsolva)
+- vége képernyő tween
+- item eltűnés tween
+- ágyú lövedék particle effekt
+
+# build 53
+- hibajavítás: a zöld játékos UI képe nem mutatta a halott állapotot, a koronás verziója pedig beragadt
+
+# build 52
+- kamera forgás kikapcsolása
+
+# build 51
+- kezdőképernyő gamepad input sémával
+- ágyú elhalálozás tween
+
+# build 50
+- dev cuccok kikapcsolása
+
+# build 49
+- asset importok: tile variációk
+- további presetek
+
+# build 48
+- kísérlet a textúra átlátszóság glitch javítására
+- asset importok: további UI ikonoks
+
+# build 47
+- patthelyzet detektálás
+- ui frissítés
+- második zene (M-mel választható)
+
+# build 46
+- a kővé dermedt játékosokról az ágyú lövedékek lepattannak
+- az ágyúk lövedékei tudják sebezni az ágyúkat, ha már egyszer visszapattantak egy itemről vagy pajzsos/halott játékosról
+
+# build 45
+- javítás: ha egy itemet cipelő játékos elalszik, az item kiesik a kezéből de lassú marad miután felébred, mintha még cipelné
+- spekulatív javítás: két szelekció egy kőtáblán para
+- aktív pajzs vizuál
+
+# build 44
+- hibajavítások
+- kontroller-játékos átvariálás
+
+# build 43
+- az alvó játékos nem sebződik itemtől / projectile-tól (átmegy fölötte)
+- a pályát elhagyó projectile-ok megesemmisülnek
+
+# build 42
+- ha legalább 2 játékos beszállt és az utolsó is meghalt, instant game over
+- cím paraméter
+- minimál víz animáció
+- nagyobb játékos és projectile hitboxok
+
+# build 41
+- környezet átalakítás (3D sziget, víz animáció)
+
+# build 40
+- új assetek
+- shield (ideiglenes vizuállal - áttetszőség): felvételkor azonnal aktiválódik és véd a lövedékek / itemek ellen (visszafordítja őket)
+- új paraméter: it_shield_time: hány másodpercig aktív a shield
+
+# build 39
+- alvásnál zZz blurb-ök spawnolnak
+- 3D dobozok helyett 2D billboard itemek: üveggömbök (sleep, slow, attack)
+
+# build 38
+- új paraméter: it_speed (eldobott doboz mozgási sebessége)
+- reszponzív mód: outer scaling, UI elemeken anchor
+- a kőfejek magasabbak lettek, születéskor és lövés után mindig választanak meguknak egy új célpontot (a hozzájuk legközelebbi játékost jelenleg) és folyamatosan annak az irányába néznek
+
+# build 37
+- UI átalakítás
+- kezdetleges kővé dermedés effekt ha elfogy a health
+- a dobozok lepattannak egymásról, visszapattanó dobozt el tud kapni az a játékos, aki eldobta
+- ha egy játékos elalszik, eldobja a nála lévő dobozt
+
+# build 36
+- az idő/health meg lett szorozva tízzel, így nem kell tizedesvessző, de még  leolvasható hogy "hány másodperce" van hátra egy játékosnak
+- új konfig paraméterek
+	pl_health_drain: ennyivel csökken a játékos HP-ja egy másodperc alatt, ha mászkál
+	pl_heal_pair: ennyi HP jár egy párért
+	pl_heal_item: ennyi HP jár a szív párért pluszban
+	ca_speed_max: az ágyú maximális sebessége
+	ca_accel: ágyú gyorsulásának mértéke
+- mindenféle kísérleti dekor és akadály elemek vannak a pályán
+- az ágyúk születéskor és doboz-találat után 0 sebességről fokozatosan gyorsulnak egy max sebességig
+
+# build 35
+- asset importok
+- time/health értékek megszorozva tízzel (nem kell tizedesvessző)
+
+# build 34
+- asset importok
+
+# build 33
+- asset importok
+
+# build 32
+- átvariált & újraírt irányítás (+egér támogatás)
+  bill1: wasd, shift, szóköz
+  bill2: nyilak + egér vagy nyilak + numpad
+  gamepad: ...
+
+# build 31
+- a pálya generáltatható "foghíjasra", a gap_percent paraméterben megadható 0-100 érték adja meg, hogy hány százalékkal kevesebb csempe legyen a pályán
+- ha a csempék száma páratlanra jönne ki, eggyel kevesebb csempe spawnol (nem lesz kezdéskor "deaktivált" csempe)
+- a szimbólumok már nem animáltak, a homokórából sleep item lett
+
+# build 30
+- ideiglenes hangok (Chiptone)
+- az első ágyú nem induláskor, hanem az első játékos spawn után jelenik meg 2 másodperccel (egyelőre fix érték)
+
+# build 29
+- az ágyúk egy szabályos kör pályán mozognak és nagyobb pályákon sem mennek a csempékre
+- asset importok
+- randomizált tile pozíciók/szögek
+
+# random ideas
+- számos időkijelző helyett homokóra minden játékosnak
+
+# build 28
+- bugfix: sleep animation is stuck when player dies
+
+# build 26-27
+- refactoring & bug fixes
+
+# build 24-25
+- item effect: slow, sleep
+- még több modolható paraméter:
+- cannon respawn
+- win condition, level time spent
+
+# build 23
+- egy csomó refaktor, apróbb UI javítások
+- mozgó (nem csak forgó) kamera
+
+# build 22
+- ha a játékos párt talált, nincs várakoztatás
+
+# build 21
+- árnyék átfedés javítás
+- json konfig fájl (config.json), benne modoláshoz szükséges URL paraméterekkel és az alapértelmezett értékekkel
+- két ágyú
+- az ágyúk random helyen spawnolnak (egyelőre megeshet, hogy egymásra), random irányba indulnak el, ha két ellentétes irányba haladó ágyú összeütközik, megfordulnak
+- a dobozokkal le lehet lőni az ágyúkat
+
+
+# build 20
+- simább kameramozgás (fokozatos gyorsulás és lassulás)
+- pl_speed_slow paraméter
+
+# build 19
+- kellett még refaktor
+- az itemek kinyírják a projectile-okat; a játékosok így pajzsként is használhatják
+- ha egy itemet hurcoló játékos hozzáérinti az itemet egy játékoshoz, az megkapja a hatását (azaz nem kell ellőni az itemet, hogy működjön)
+- az itemet hurcoló játékosok lassabban mozognak (könnyebb tőlük elmenekülni)
+- a lenullázott játékosoknál lévő itemet újra fel lehet venni
+
+# build 18
+- még refaktor
+- gyógyulás/sebződés számok
+
+# build 17
+- refaktor
+
+# build 16
+- némi refaktor
+- a dobozok tweenelve jelennek meg és tűnnek el a pályát elhagyva
+
+# build 15 
+- javítva: játékos animáció bug ha elfogyott az idő (build 14 regresszió)
+- itemek "kilövése" (3D doboz)
+
+# build 11-14 / stream: 2.5D konverzió + célzás, item aktiváció
+- szabadon mozgatható kamera, állítható FoV, adatokat megjelenítő UI
+- billboard mesh torzítás
+- egy helyben állás célzás közben (animáció!)
+- célzás gomb nyomvatartással
+- másodlagos gomb vagy elsődleges gomb nyomvatartás megállítja a játékost
+- célzás egyenes vonallal vagy FoV-val a mozgás irány input segítségével
+	vagy második analóg stickkel
+
+# build 10
+- egyenletes szimbólum kiosztás páronként randomizálás helyett
+- 4 új placeholder szimbólum (item)
+- felvehető itemek, egy slot, új item felülírja az előzőt
+- pár bónusz +3mp (5mp helyett)
+- azonnal aktiválódó item: szív (+5mp)
+
+# build 9
+- páratlan számú tile támogatás (ilyenkor egy random tile eltávolítása generálás után)
+- játékos objektum (mostantól: kamuárnyék) és játékos animáció kettéválasztása
+
+# build 8
+- searchparam alapú modolás alapjai
+
+# build 7
+- játékosonként idő ("élet") automatikus csökkenéssel + UI elemek
+- dinamikus fal spawnolás
+- kamera középre igazítása
+- minden pár után 5 mp "gyógyulás" az adott játékosnak

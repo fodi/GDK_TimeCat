@@ -769,12 +769,13 @@
 								{
 									"customAction": "spawn",
 									"objectClass": "Projectile",
-									"sid": 425722420684544,
+									"sid": 187271066529143,
 									"parameters": [
 										"Cannon.X",
 										"Cannon.Y",
 										"Cannon.R_Projectile_MovementSpeed",
-										"Cannon.Angle"
+										"Cannon.Angle",
+										"Cannon.UID"
 									]
 								},
 								{
@@ -1126,6 +1127,56 @@
 							],
 							"sid": 225619912471130,
 							"children": [
+								{
+									"eventType": "comment",
+									"text": "Destroy projectiles that were recently spawned by the cannon"
+								},
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-instance-variable",
+											"objectClass": "Projectile",
+											"sid": 112965258047235,
+											"parameters": {
+												"instance-variable": "cannonUID",
+												"comparison": 0,
+												"value": "Cannon.UID"
+											}
+										},
+										{
+											"id": "is-timer-running",
+											"objectClass": "Projectile",
+											"sid": 203612320631376,
+											"behaviorType": "Timer",
+											"parameters": {
+												"tag": "TIMER_Projectile_RecentlySpawned"
+											}
+										}
+									],
+									"actions": [
+										{
+											"customAction": "remove",
+											"objectClass": "Projectile",
+											"sid": 458195684985463
+										},
+										{
+											"id": "log",
+											"objectClass": "Browser",
+											"sid": 682979451642111,
+											"disabled": true,
+											"parameters": {
+												"type": "log",
+												"message": "\"Destroying projectile because it was recently spawned by a dead cannon\""
+											}
+										}
+									],
+									"sid": 529646532187799
+								},
+								{
+									"eventType": "comment",
+									"text": "Tween out cannon"
+								},
 								{
 									"eventType": "block",
 									"conditions": [

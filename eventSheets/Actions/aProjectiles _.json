@@ -38,6 +38,13 @@
 					"initialValue": "0",
 					"comment": "",
 					"sid": 297542659930192
+				},
+				{
+					"name": "cannonUID",
+					"type": "number",
+					"initialValue": "-1",
+					"comment": "",
+					"sid": 904895782924067
 				}
 			],
 			"eventType": "custom-ace-block",
@@ -77,6 +84,15 @@
 							}
 						},
 						{
+							"id": "set-instvar-value",
+							"objectClass": "Projectile",
+							"sid": 468225742804711,
+							"parameters": {
+								"instance-variable": "cannonUID",
+								"value": "cannonUID"
+							}
+						},
+						{
 							"id": "set-speed",
 							"objectClass": "Projectile",
 							"sid": 702306236926921,
@@ -102,6 +118,17 @@
 								"duration": "1",
 								"type": "regular",
 								"tag": "TIMER_Projectile_Cleanup"
+							}
+						},
+						{
+							"id": "start-timer",
+							"objectClass": "Projectile",
+							"sid": 346615646131861,
+							"behaviorType": "Timer",
+							"parameters": {
+								"duration": "0.6",
+								"type": "once",
+								"tag": "TIMER_Projectile_RecentlySpawned"
 							}
 						}
 					],

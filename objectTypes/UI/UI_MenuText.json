@@ -11,20 +11,6 @@
 			"desc": "",
 			"show": true,
 			"sid": 392485385019488
-		},
-		{
-			"name": "initX",
-			"type": "number",
-			"desc": "",
-			"show": true,
-			"sid": 440516963165892
-		},
-		{
-			"name": "initY",
-			"type": "number",
-			"desc": "",
-			"show": true,
-			"sid": 312488744049168
 		}
 	],
 	"behaviorTypes": [

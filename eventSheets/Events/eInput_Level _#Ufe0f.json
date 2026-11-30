@@ -2042,6 +2042,14 @@
 									"parameters": {
 										"key": 38
 									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 716080969450684,
+									"parameters": {
+										"key": 104
+									}
 								}
 							],
 							"actions": [
@@ -2089,6 +2097,22 @@
 									"sid": 317074150182106,
 									"parameters": {
 										"key": 40
+									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 962355392425698,
+									"parameters": {
+										"key": 98
+									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 431835751465184,
+									"parameters": {
+										"key": 101
 									}
 								}
 							],
@@ -2138,6 +2162,14 @@
 									"parameters": {
 										"key": 37
 									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 685639455972242,
+									"parameters": {
+										"key": 100
+									}
 								}
 							],
 							"actions": [
@@ -2185,6 +2217,14 @@
 									"sid": 960725737638211,
 									"parameters": {
 										"key": 39
+									}
+								},
+								{
+									"id": "key-is-down",
+									"objectClass": "Keyboard",
+									"sid": 591175774835347,
+									"parameters": {
+										"key": 102
 									}
 								}
 							],
@@ -2242,7 +2282,7 @@
 						{
 							"id": "on-click",
 							"objectClass": "Mouse",
-							"sid": 914349504585522,
+							"sid": 634826142208494,
 							"parameters": {
 								"mouse-button": "right",
 								"click-type": "clicked"
@@ -2253,13 +2293,13 @@
 						{
 							"customAction": "onAction",
 							"objectClass": "Player",
-							"sid": 629686570383380,
+							"sid": 365186171052852,
 							"parameters": [
 								"7"
 							]
 						}
 					],
-					"sid": 407764999617814
+					"sid": 878217713813289
 				},
 				{
 					"eventType": "block",
@@ -2267,7 +2307,7 @@
 						{
 							"id": "compare-instance-variable",
 							"objectClass": "Player",
-							"sid": 579002908498517,
+							"sid": 809541633909876,
 							"parameters": {
 								"instance-variable": "playerId",
 								"comparison": 0,
@@ -2279,7 +2319,7 @@
 						{
 							"id": "set-instvar-value",
 							"objectClass": "Player",
-							"sid": 291782487261701,
+							"sid": 199235273899957,
 							"parameters": {
 								"instance-variable": "IN_Aim",
 								"value": "YES"
@@ -2288,14 +2328,23 @@
 						{
 							"id": "set-instvar-value",
 							"objectClass": "Player",
-							"sid": 922472723736825,
+							"sid": 849424124986110,
+							"parameters": {
+								"instance-variable": "IN_Move",
+								"value": "NO"
+							}
+						},
+						{
+							"id": "set-instvar-value",
+							"objectClass": "Player",
+							"sid": 312828127971568,
 							"parameters": {
 								"instance-variable": "IN_Aim_Angle",
 								"value": "angle(Player.X, Player.Y, 3DCamera.CanvasToLayerX(LAYER_Main, Mouse.AbsoluteX, Mouse.AbsoluteY, 0), 3DCamera.CanvasToLayerY(LAYER_Main, Mouse.AbsoluteX, Mouse.AbsoluteY, 0))"
 							}
 						}
 					],
-					"sid": 972367264347992,
+					"sid": 709082243798558,
 					"children": [
 						{
 							"eventType": "block",
@@ -2303,7 +2352,7 @@
 								{
 									"id": "mouse-button-is-down",
 									"objectClass": "Mouse",
-									"sid": 975240721867253,
+									"sid": 730669931213183,
 									"parameters": {
 										"mouse-button": "left"
 									}
@@ -2313,7 +2362,7 @@
 								{
 									"id": "set-instvar-value",
 									"objectClass": "Player",
-									"sid": 535054556576985,
+									"sid": 811993222497269,
 									"parameters": {
 										"instance-variable": "IN_Move",
 										"value": "YES"
@@ -2322,7 +2371,7 @@
 								{
 									"id": "set-instvar-value",
 									"objectClass": "Player",
-									"sid": 699704520115864,
+									"sid": 630789902905868,
 									"parameters": {
 										"instance-variable": "IN_Aim",
 										"value": "NO"
@@ -2331,19 +2380,19 @@
 								{
 									"id": "set-instvar-value",
 									"objectClass": "Player",
-									"sid": 286094263716024,
+									"sid": 554606200361629,
 									"parameters": {
 										"instance-variable": "IN_Move_Angle",
 										"value": "Self.IN_Aim_Angle"
 									}
 								}
 							],
-							"sid": 167394508037303
+							"sid": 857244498209990
 						}
 					]
 				}
 			],
-			"sid": 391321992277695
+			"sid": 477268035044451
 		},
 		{
 			"eventType": "group",

@@ -25,6 +25,13 @@
 			"desc": "",
 			"show": true,
 			"sid": 597255942359236
+		},
+		{
+			"name": "cannonUID",
+			"type": "number",
+			"desc": "",
+			"show": true,
+			"sid": 787342252331207
 		}
 	],
 	"behaviorTypes": [

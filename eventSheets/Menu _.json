@@ -34,7 +34,17 @@
 					"sid": 773106314372003
 				}
 			],
-			"actions": [],
+			"actions": [
+				{
+					"id": "scroll-to-position",
+					"objectClass": "System",
+					"sid": 496016728585450,
+					"parameters": {
+						"x": "LayoutWidth * 0.5",
+						"y": "LayoutHeight * 0.5"
+					}
+				}
+			],
 			"sid": 375259258150390,
 			"children": [
 				{
@@ -101,183 +111,6 @@
 						}
 					],
 					"sid": 109565956019444
-				}
-			]
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "on-created",
-					"objectClass": "UI_MenuText",
-					"sid": 680360313897418
-				}
-			],
-			"actions": [
-				{
-					"id": "set-instvar-value",
-					"objectClass": "UI_MenuText",
-					"sid": 412972175865862,
-					"disabled": true,
-					"parameters": {
-						"instance-variable": "initX",
-						"value": "Self.X"
-					}
-				},
-				{
-					"id": "set-instvar-value",
-					"objectClass": "UI_MenuText",
-					"sid": 160689046620740,
-					"disabled": true,
-					"parameters": {
-						"instance-variable": "initY",
-						"value": "Self.Y"
-					}
-				},
-				{
-					"type": "comment",
-					"text": "todo mn"
-				},
-				{
-					"id": "set-position",
-					"objectClass": "UI_MenuText",
-					"sid": 227453733898945,
-					"disabled": true,
-					"parameters": {
-						"x": "C_menuItemsMidX + cos(angle(C_menuItemsMidX, C_menuItemsMidY, Self.X, Self.Y)) * 400",
-						"y": "C_menuItemsMidY + sin(angle(C_menuItemsMidX, C_menuItemsMidY, Self.X, Self.Y)) * 400"
-					}
-				}
-			],
-			"sid": 382946763242760,
-			"children": [
-				{
-					"eventType": "variable",
-					"name": "tweenType",
-					"type": "number",
-					"initialValue": "0",
-					"comment": "",
-					"isStatic": false,
-					"isConstant": false,
-					"sid": 700238654340285
-				},
-				{
-					"eventType": "block",
-					"conditions": [],
-					"actions": [
-						{
-							"id": "set-eventvar-value",
-							"objectClass": "System",
-							"sid": 846131622349337,
-							"parameters": {
-								"variable": "tweenType",
-								"value": "choose(1, 2)"
-							}
-						}
-					],
-					"sid": 216319101721200,
-					"disabled": true
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-eventvar",
-							"objectClass": "System",
-							"sid": 293432067823731,
-							"parameters": {
-								"variable": "tweenType",
-								"comparison": 0,
-								"value": "1"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "tween-two-properties",
-							"objectClass": "UI_MenuText",
-							"sid": 167697291553971,
-							"behaviorType": "Tween",
-							"parameters": {
-								"tags": "\"\"",
-								"property": "position",
-								"end-x": "Self.initX",
-								"end-y": "Self.initY",
-								"time": "random(1.2, 1.7)",
-								"ease": "easeoutbounce",
-								"destroy-on-complete": "no",
-								"loop": "no",
-								"ping-pong": "no",
-								"repeat-count": "1"
-							}
-						}
-					],
-					"sid": 278352261710542,
-					"disabled": true
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-eventvar",
-							"objectClass": "System",
-							"sid": 497810925319185,
-							"parameters": {
-								"variable": "tweenType",
-								"comparison": 0,
-								"value": "2"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "tween-two-properties",
-							"objectClass": "UI_MenuText",
-							"sid": 258003443540684,
-							"behaviorType": "Tween",
-							"parameters": {
-								"tags": "\"\"",
-								"property": "position",
-								"end-x": "Self.initX",
-								"end-y": "Self.initY",
-								"time": "random(1.2, 1.7)",
-								"ease": "easeoutback",
-								"destroy-on-complete": "no",
-								"loop": "no",
-								"ping-pong": "no",
-								"repeat-count": "1"
-							}
-						}
-					],
-					"sid": 840681924857557,
-					"disabled": true
-				},
-				{
-					"eventType": "comment",
-					"text": "todo remove \"exit\" menu item on web builds"
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-instance-variable",
-							"objectClass": "UI_MenuText",
-							"sid": 495193369056492,
-							"parameters": {
-								"instance-variable": "role",
-								"comparison": 0,
-								"value": "ROLE_Exit"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "destroy",
-							"objectClass": "UI_MenuText",
-							"sid": 705384537446924
-						}
-					],
-					"sid": 588546434189900
 				}
 			]
 		},
@@ -401,29 +234,6 @@
 						}
 					],
 					"sid": 151123183263788
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-instance-variable",
-							"objectClass": "UI_MenuText",
-							"sid": 278905231227124,
-							"parameters": {
-								"instance-variable": "role",
-								"comparison": 0,
-								"value": "ROLE_Exit"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "close",
-							"objectClass": "Browser",
-							"sid": 202737181297060
-						}
-					],
-					"sid": 368287427906792
 				}
 			]
 		},
@@ -495,6 +305,92 @@
 			],
 			"sid": 384572606748455,
 			"isOrBlock": true
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 946204886227353,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "UI_SVG"
+					}
+				}
+			],
+			"actions": [],
+			"sid": 593566832025535,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "UI_SVG",
+							"sid": 180762046419563,
+							"parameters": {
+								"instance-variable": "role",
+								"comparison": 0,
+								"value": "ROLE_AuthorLogo"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "open-url-in-new-window",
+							"objectClass": "Browser",
+							"sid": 332332310297735,
+							"parameters": {
+								"url": "\"https://gamedevklub.hu\"",
+								"tag": "\"_blank\""
+							}
+						}
+					],
+					"sid": 448708935333857
+				}
+			]
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-created",
+					"objectClass": "UI_TextSF",
+					"sid": 574441012364788
+				}
+			],
+			"actions": [],
+			"sid": 779407202388482,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "UI_TextSF",
+							"sid": 695002974049651,
+							"parameters": {
+								"instance-variable": "role",
+								"comparison": 0,
+								"value": "ROLE_Build"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-text",
+							"objectClass": "UI_TextSF",
+							"sid": 898099038014900,
+							"parameters": {
+								"text": "\"Build \" & projectversion"
+							}
+						}
+					],
+					"sid": 545546043281472
+				}
+			]
 		}
 	],
 	"sid": 940117091554371

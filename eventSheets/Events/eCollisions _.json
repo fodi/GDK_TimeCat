@@ -456,38 +456,92 @@
 							}
 						}
 					],
-					"actions": [
+					"actions": [],
+					"sid": 155524659171186,
+					"children": [
 						{
-							"id": "set-angle-of-motion",
-							"objectClass": "Projectile",
-							"sid": 395306058698874,
-							"behaviorType": "Bullet",
-							"parameters": {
-								"angle": "angle(Item.X, Item.Y, Projectile.X, Projectile.Y)"
-							}
+							"eventType": "comment",
+							"text": "If projectile was recently spawned, immediately destroy it"
 						},
 						{
-							"id": "set-instvar-value",
-							"objectClass": "Projectile",
-							"sid": 636259790671523,
-							"parameters": {
-								"instance-variable": "hasBounced",
-								"value": "YES"
-							}
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "is-timer-running",
+									"objectClass": "Projectile",
+									"sid": 337299688517696,
+									"behaviorType": "Timer",
+									"parameters": {
+										"tag": "TIMER_Projectile_RecentlySpawned"
+									}
+								}
+							],
+							"actions": [
+								{
+									"customAction": "remove",
+									"objectClass": "Projectile",
+									"sid": 860116647808758
+								},
+								{
+									"id": "log",
+									"objectClass": "Browser",
+									"sid": 775003655861144,
+									"disabled": true,
+									"parameters": {
+										"type": "log",
+										"message": "\"Item destroyed recently spawned projectile.\""
+									}
+								}
+							],
+							"sid": 949172579554762
 						},
 						{
-							"callFunction": "playSoundAt",
-							"sid": 368681710994344,
-							"parameters": [
-								"Cannon.X",
-								"Cannon.Y",
-								"SFX_Collision_Item_Projectile",
-								"4",
-								"NO"
-							]
+							"eventType": "comment",
+							"text": "Otherwise, deflect projectile"
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "else",
+									"objectClass": "System",
+									"sid": 991685626940312
+								}
+							],
+							"actions": [
+								{
+									"id": "set-angle-of-motion",
+									"objectClass": "Projectile",
+									"sid": 593571926196652,
+									"behaviorType": "Bullet",
+									"parameters": {
+										"angle": "angle(Item.X, Item.Y, Projectile.X, Projectile.Y)"
+									}
+								},
+								{
+									"id": "set-instvar-value",
+									"objectClass": "Projectile",
+									"sid": 955576363313784,
+									"parameters": {
+										"instance-variable": "hasBounced",
+										"value": "YES"
+									}
+								},
+								{
+									"callFunction": "playSoundAt",
+									"sid": 563863774366353,
+									"parameters": [
+										"Cannon.X",
+										"Cannon.Y",
+										"SFX_Collision_Item_Projectile",
+										"4",
+										"NO"
+									]
+								}
+							],
+							"sid": 843335242006137
 						}
-					],
-					"sid": 155524659171186
+					]
 				}
 			]
 		},

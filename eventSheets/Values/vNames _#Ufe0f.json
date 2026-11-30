@@ -884,6 +884,16 @@
 			"sid": 339226896632115
 		},
 		{
+			"eventType": "variable",
+			"name": "ROLE_Build",
+			"type": "string",
+			"initialValue": "Build",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 881513708084469
+		},
+		{
 			"eventType": "comment",
 			"text": "Solids"
 		},
@@ -1258,6 +1268,16 @@
 			"isStatic": false,
 			"isConstant": true,
 			"sid": 387534686585754
+		},
+		{
+			"eventType": "variable",
+			"name": "TIMER_Projectile_RecentlySpawned",
+			"type": "string",
+			"initialValue": "Projectile_RecentlySpawned",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 490232463154770
 		},
 		{
 			"eventType": "variable",
