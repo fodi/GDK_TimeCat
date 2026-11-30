@@ -44,6 +44,11 @@
 			"behaviorId": "Timer",
 			"name": "Timer",
 			"sid": 236236091657871
+		},
+		{
+			"behaviorId": "Tween",
+			"name": "Tween",
+			"sid": 714668415089631
 		}
 	],
 	"effectTypes": [

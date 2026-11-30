@@ -81,9 +81,9 @@
 					"locked": false,
 					"world": {
 						"x": 173,
-						"y": 176,
-						"width": 215,
-						"height": 292,
+						"y": 156,
+						"width": 180,
+						"height": 244,
 						"originX": 0.5,
 						"originY": 0.49426605504587157,
 						"color": [
@@ -1117,6 +1117,109 @@
 						"height": 30,
 						"originX": 0.5,
 						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "UI_TextSF",
+					"properties": {
+						"text": "M: toggle music\nF: toggle full screen",
+						"enable-bbcode": true,
+						"character-width": 30,
+						"character-height": 30,
+						"character-set": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZÍÉÁŰŐÚÖÜÓ[\\]^_`abcdefghijklmnopqrstuvwxyzíéáűőúöüó{|}~Ä«»Ł",
+						"spacing-data": "[[12,\" \"],[24,\"!\\\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZÍÉÁÚÓÚÖÜÓ[\\]^_`abcdefghijklmnopqrstuvwxyzíéáúóúöüó{|}~Ä«»\"],[15,\"Ł\"]]",
+						"scale": 0.35,
+						"character-spacing": 0,
+						"line-height": 0,
+						"horizontal-alignment": "left",
+						"vertical-alignment": "bottom",
+						"wrapping": "word",
+						"initially-visible": true,
+						"origin": "top-left",
+						"read-aloud": false
+					},
+					"uid": 95,
+					"sid": 289756619170944,
+					"tags": "",
+					"instanceVariables": {
+						"role": "",
+						"paramNumber": 0,
+						"paramString": ""
+					},
+					"behaviors": {
+						"Anchor": {
+							"properties": {
+								"left-edge": "none",
+								"top-edge": "none",
+								"right-edge": "none",
+								"bottom-edge": "none",
+								"enabled": false
+							}
+						},
+						"Sine": {
+							"properties": {
+								"movement": "horizontal",
+								"wave": "sine",
+								"period": 4,
+								"period-random": 0,
+								"period-offset": 0,
+								"period-offset-random": 0,
+								"magnitude": 50,
+								"magnitude-random": 0,
+								"enabled": false,
+								"live-preview": false
+							}
+						}
+					},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 95,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": true,
+							"w": true,
+							"h": true,
+							"a": true,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 289756619170944,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 4,
+						"y": 310,
+						"width": 307,
+						"height": 23,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,

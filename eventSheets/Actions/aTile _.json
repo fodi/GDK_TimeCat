@@ -994,6 +994,23 @@
 								"parameter-index": "4",
 								"value": "40"
 							}
+						},
+						{
+							"id": "tween-value",
+							"objectClass": "fTile",
+							"sid": 250694587748216,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "TWEEN_Tile_Outline_FadeOut",
+								"start-value": "100",
+								"end-value": "0",
+								"time": "1",
+								"ease": "default",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
 						}
 					],
 					"sid": 998660207643736

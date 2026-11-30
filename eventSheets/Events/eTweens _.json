@@ -355,6 +355,70 @@
 				}
 			],
 			"sid": 435979228908834
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "Tile tweens",
+			"description": "",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"bookmark": true,
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "is-playing",
+							"objectClass": "Tile",
+							"sid": 115193620888667,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "TWEEN_Tile_Outline_FadeOut"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-effect-parameter",
+							"objectClass": "Tile",
+							"sid": 559396333786610,
+							"parameters": {
+								"effect": "EFFECT_Tile_Outline",
+								"parameter-index": "4",
+								"value": "Tile.Tween.Value(TWEEN_Tile_Outline_FadeOut)"
+							}
+						}
+					],
+					"sid": 544217873539875
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-tweens-finished",
+							"objectClass": "Tile",
+							"sid": 402164925137758,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "TWEEN_Tile_Outline_FadeOut"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-effect-enabled",
+							"objectClass": "Tile",
+							"sid": 416832561901741,
+							"parameters": {
+								"mode": "disable",
+								"effect": "EFFECT_Tile_Outline"
+							}
+						}
+					],
+					"sid": 878287151105521
+				}
+			],
+			"sid": 604152729961720
 		}
 	],
 	"sid": 858674299755667

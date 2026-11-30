@@ -1452,6 +1452,16 @@
 			"isStatic": false,
 			"isConstant": true,
 			"sid": 221134702150182
+		},
+		{
+			"eventType": "variable",
+			"name": "TWEEN_Tile_Outline_FadeOut",
+			"type": "string",
+			"initialValue": "Tile_Outline_FadeOut",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 307093135274135
 		}
 	],
 	"sid": 359473117755789

@@ -43,11 +43,11 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 430019536985124,
+							"sid": 119284556730065,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "AUDIO_BGM & 2",
-								"loop": "not-looping",
+								"loop": "looping",
 								"volume": "0",
 								"stereo-pan": "0",
 								"tag-optional": "AUDIO_BGM & 2"
@@ -98,11 +98,11 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 304594744140307,
+							"sid": 132338449534811,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "AUDIO_BGM & 1",
-								"loop": "not-looping",
+								"loop": "looping",
 								"volume": "0",
 								"stereo-pan": "0",
 								"tag-optional": "AUDIO_BGM & 1"
