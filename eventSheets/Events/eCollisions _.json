@@ -561,12 +561,7 @@
 					}
 				}
 			],
-			"actions": [
-				{
-					"type": "comment",
-					"text": "todo slow down cannons?"
-				}
-			],
+			"actions": [],
 			"sid": 879981744248505,
 			"children": [
 				{
@@ -615,10 +610,6 @@
 			"actions": [],
 			"sid": 442998353580713,
 			"children": [
-				{
-					"eventType": "comment",
-					"text": "todo_maybe ca?"
-				},
 				{
 					"eventType": "block",
 					"conditions": [

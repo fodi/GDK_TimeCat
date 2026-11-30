@@ -63,6 +63,10 @@
 				},
 				{
 					"type": "comment",
+					"text": "todo cannons should move on a rectangle with rounded corners (or an octogon) outside the level"
+				},
+				{
+					"type": "comment",
 					"text": "todo make sure cannons don't spawn on top of / too near each other"
 				}
 			],
@@ -565,10 +569,6 @@
 								{
 									"eventType": "comment",
 									"text": "Look directly at player if within X degrees"
-								},
-								{
-									"eventType": "comment",
-									"text": "todo mn or just look directly at selected player and only lerp while switching targets"
 								},
 								{
 									"eventType": "block",
@@ -1690,10 +1690,6 @@
 												"variable": "movementAngle",
 												"value": "knockbackAngle + 180 - (particleConeAngle* 0.5)+ loopindex * int(particleConeAngle / count)"
 											}
-										},
-										{
-											"type": "comment",
-											"text": "todo particle speed / distance stuff based on knockback angle"
 										},
 										{
 											"id": "set-eventvar-value",

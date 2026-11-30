@@ -135,20 +135,6 @@
 		},
 		{
 			"eventType": "comment",
-			"text": "Effects"
-		},
-		{
-			"eventType": "variable",
-			"name": "EFFECT_Tile_Outline",
-			"type": "string",
-			"initialValue": "Outline",
-			"comment": "",
-			"isStatic": false,
-			"isConstant": true,
-			"sid": 543168788246791
-		},
-		{
-			"eventType": "comment",
 			"text": "Files"
 		},
 		{
@@ -1462,6 +1448,16 @@
 			"isStatic": false,
 			"isConstant": true,
 			"sid": 307093135274135
+		},
+		{
+			"eventType": "variable",
+			"name": "LAYER_FakeLights",
+			"type": "string",
+			"initialValue": "FakeLights",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": true,
+			"sid": 863210110835160
 		}
 	],
 	"sid": 359473117755789

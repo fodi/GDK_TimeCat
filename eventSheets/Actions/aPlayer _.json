@@ -358,6 +358,31 @@
 												}
 											],
 											"sid": 577812282699804
+										},
+										{
+											"eventType": "block",
+											"conditions": [
+												{
+													"id": "pick-children",
+													"objectClass": "Player",
+													"sid": 138584859574321,
+													"parameters": {
+														"child": "FakeLight",
+														"which": "own"
+													}
+												}
+											],
+											"actions": [
+												{
+													"id": "move-to-layer",
+													"objectClass": "FakeLight",
+													"sid": 489850625044902,
+													"parameters": {
+														"layer": "LAYER_FakeLights"
+													}
+												}
+											],
+											"sid": 158592287011409
 										}
 									]
 								},
@@ -371,10 +396,6 @@
 										}
 									],
 									"actions": [
-										{
-											"type": "comment",
-											"text": "todo_nth audio/visual feedback"
-										},
 										{
 											"id": "log",
 											"objectClass": "Browser",
@@ -570,14 +591,6 @@
 											],
 											"sid": 201447142053360,
 											"isOrBlock": true
-										},
-										{
-											"eventType": "comment",
-											"text": "todo fix bug when pressing keyboard aim button sets angle of player even if no angle is specified using keys (regression due to mouse aim)"
-										},
-										{
-											"eventType": "comment",
-											"text": "todo IN_Mouse, use \"mouse moved\" timer to keep it \"active\""
 										},
 										{
 											"eventType": "comment",
@@ -1155,6 +1168,32 @@
 									"sid": 305811930777222
 								}
 							]
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "pick-children",
+									"objectClass": "Player",
+									"sid": 684645169047932,
+									"parameters": {
+										"child": "FakeLight",
+										"which": "own"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-position",
+									"objectClass": "FakeLight",
+									"sid": 583587328047070,
+									"parameters": {
+										"x": "3DCamera.LayerToLayerX(LAYER_Main, LAYER_UI, Player.X, Player.Y, 0)",
+										"y": "3DCamera.LayerToLayerY(LAYER_Main, LAYER_UI, Player.X, Player.Y, 0)"
+									}
+								}
+							],
+							"sid": 609179774900323
 						}
 					]
 				},
@@ -1186,10 +1225,6 @@
 					],
 					"sid": 684002622893754,
 					"children": [
-						{
-							"eventType": "comment",
-							"text": "todo: on join, select color first, then spawn player"
-						},
 						{
 							"eventType": "block",
 							"conditions": [
@@ -1884,10 +1919,6 @@
 										},
 										{
 											"eventType": "comment",
-											"text": "todo check if I deleted something accidentally (see comment above)"
-										},
-										{
-											"eventType": "comment",
 											"text": "Check if there are any other non-dead players"
 										},
 										{
@@ -2204,7 +2235,6 @@
 															"objectClass": "Player",
 															"customActionObjectClass": "fBlurbSpawners",
 															"sid": 866508907317701,
-															"breakpoint": true,
 															"parameters": [
 																"str(roundToDp(amount, 1)) & \" sec\"",
 																"Self.R_Blurb_ZElevation_Normal",

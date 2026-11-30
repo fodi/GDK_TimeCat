@@ -201,42 +201,6 @@
 			"name": "Solid",
 			"author": "Scirra",
 			"bundled": false
-		},
-		{
-			"type": "effect",
-			"id": "blurhorizontal",
-			"name": "Blur horizontal",
-			"author": "Scirra",
-			"bundled": false
-		},
-		{
-			"type": "effect",
-			"id": "blurvertical",
-			"name": "Blur vertical",
-			"author": "Scirra",
-			"bundled": false
-		},
-		{
-			"type": "effect",
-			"id": "radialblur",
-			"name": "Radial blur",
-			"author": "Scirra",
-			"bundled": false
-		},
-		{
-			"type": "effect",
-			"id": "skymen_BetterOutline",
-			"name": "Better Outline",
-			"author": "skymen",
-			"bundled": false,
-			"version": "2.1.0.1"
-		},
-		{
-			"type": "effect",
-			"id": "warpobject",
-			"name": "Warp object",
-			"author": "Scirra",
-			"bundled": false
 		}
 	],
 	"uniqueId": "yvkam1laji5",
@@ -256,7 +220,9 @@
 			"Water",
 			"Shield",
 			"Projectile_Particles",
-			"PlayerAim"
+			"PlayerAim",
+			"FakeLight",
+			"TileOutline"
 		],
 		"subfolders": [
 			{
@@ -1062,7 +1028,7 @@
 	},
 	"properties": {
 		"description": "",
-		"version": "65c",
+		"version": "66",
 		"autoIncrementVersion": false,
 		"author": "Lasermagnet Games",
 		"authorEmail": "games@lasermagnet.com",

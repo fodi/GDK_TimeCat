@@ -2,10 +2,6 @@
 	"name": "Menu 📚",
 	"events": [
 		{
-			"eventType": "comment",
-			"text": "todo cleanup!!!"
-		},
-		{
 			"eventType": "include",
 			"includeSheet": "eInput_Global 🔘"
 		},
@@ -93,32 +89,6 @@
 						{
 							"id": "compare-instance-variable",
 							"objectClass": "UI_MenuText",
-							"sid": 959530748605173,
-							"parameters": {
-								"instance-variable": "role",
-								"comparison": 0,
-								"value": "ROLE_Settings"
-							}
-						}
-					],
-					"actions": [
-						{
-							"id": "alert",
-							"objectClass": "Browser",
-							"sid": 569302275281577,
-							"parameters": {
-								"message": "\"todo :)\""
-							}
-						}
-					],
-					"sid": 280051815876081
-				},
-				{
-					"eventType": "block",
-					"conditions": [
-						{
-							"id": "compare-instance-variable",
-							"objectClass": "UI_MenuText",
 							"sid": 756395574969274,
 							"parameters": {
 								"instance-variable": "role",
@@ -145,6 +115,24 @@
 						{
 							"id": "compare-instance-variable",
 							"objectClass": "UI_MenuText",
+							"sid": 529041012856367,
+							"parameters": {
+								"instance-variable": "role",
+								"comparison": 0,
+								"value": "ROLE_Settings"
+							}
+						}
+					],
+					"actions": [],
+					"sid": 199875344379422,
+					"disabled": true
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-instance-variable",
+							"objectClass": "UI_MenuText",
 							"sid": 541761089492623,
 							"parameters": {
 								"instance-variable": "role",
@@ -153,17 +141,9 @@
 							}
 						}
 					],
-					"actions": [
-						{
-							"id": "alert",
-							"objectClass": "Browser",
-							"sid": 422236342501092,
-							"parameters": {
-								"message": "\"todo :)\""
-							}
-						}
-					],
-					"sid": 151123183263788
+					"actions": [],
+					"sid": 151123183263788,
+					"disabled": true
 				}
 			]
 		},

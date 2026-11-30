@@ -51,12 +51,7 @@
 			"sid": 714668415089631
 		}
 	],
-	"effectTypes": [
-		{
-			"effectId": "skymen_BetterOutline",
-			"name": "Outline"
-		}
-	],
+	"effectTypes": [],
 	"members": [
 		"Tile"
 	]

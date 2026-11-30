@@ -1,3 +1,12 @@
+# build 66: perfromance optimizations
+- replaced tile outline effect with a sprite based alternative (TileOutline object) for better performance
+- reduced collision cell size
+- disabled "force own texture" on Main layer
+- added a new stone tile variation (now there are 4)
+
+# build 65
+- experimental darkness / player light radius feature (not enabled yet)
+
 # build 64
 - support for default & URL parameter based override
 - new overrides
@@ -21,48 +30,49 @@
 - dead cannon textures
 
 # build 60
-- függetlenített inputok: max 4 gamepad, max 2 billentyűzet, max 1 egér
+- independent input handling: up to 4 players on gamepads, 2 on the keyboard, one on the mouse
 
 # build 59
-- beviteli módtól függetlenül az első csatlakozó játékos lesz a piros, második a zöld, harmadik a sárga, negyedik a lila
+- player IDs / colours are now independent of their input methods; first player who joins will be red, second will be green, then yellow and purple
 
 # build 58
 - cannon knockback & 3d "particles" flying out when destroyed
 
 # build 57
 - refeactoring, code cleanup, added comments
-- új tile kijelölés effekt: a kör alakú animált cucc helyett körvonal
+- new tile selection visual: tile outline instead of animated sprite
 
 # build 56
-- menü képernyő
+- added basic menu screen
 
 # build 55
-- JAVÍTVA (build 55b): ha felveszel egy itemet és nem eldobod, hanem hozzáérinted egy másik játékoshoz akkor az árnyéka ugyanúgy marad mintha a kezünkben lenne
-- JAVÍTVA (build 55b): ha eledobod az itemet valakira akkor az árnyék ott marad ahol a playert eltalálták és arról az árnyékról lepattanhatnak más eldobott itemek
+- bugfix (regression since 55b): when a held (not thrown) item hits aother player, it wasn't destroyed properly (their shadows still remained)
+- bugfix (regression since 55b): when a thrown item hit another player, its shadow didn't despawn (and it was still colliding with other thrown)
 
 # build 54
-- refaktor / kód takarítás
-- konfiggal ki/be kapcsolható a kamera forgás (alapból kikapcsolva) és mozgás (alapból bekapcsolva)
-- vége képernyő tween
-- item eltűnés tween
-- ágyú lövedék particle effekt
+- refactoring / code cleanup
+- camera rotation and movement can be toggled with URL parameters
+- added end screen tween
+- added item destruction tween
+- added particle effect to enemy projectiles
 
-# build 53
+# build 53: gamer weekend patch #2
+- bugfix: the green player's
 - hibajavítás: a zöld játékos UI képe nem mutatta a halott állapotot, a koronás verziója pedig beragadt
 
-# build 52
-- kamera forgás kikapcsolása
+# build 52: gamer weekend patch #1
+- disabled camera rotation by default
 
-# build 51
-- kezdőképernyő gamepad input sémával
-- ágyú elhalálozás tween
+# build 51: on the train to gamer weekend
+- added start screen with gamepad input instructions
+- added enemy cannon destruction tween
 
 # build 50
-- dev cuccok kikapcsolása
+- disabled most developer cheats
 
 # build 49
-- asset importok: tile variációk
-- további presetek
+- added new stone tile variation assets
+- added more game rule presets
 
 # build 48
 - kísérlet a textúra átlátszóság glitch javítására

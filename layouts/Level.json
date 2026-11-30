@@ -27,7 +27,7 @@
 			"parallaxX": 1,
 			"parallaxY": 1,
 			"scaleRate": 1,
-			"forceOwnTexture": true,
+			"forceOwnTexture": false,
 			"renderingMode": "3d",
 			"drawOrder": "z-order",
 			"useRenderCells": false,
@@ -134,6 +134,40 @@
 			"drawOrder": "z-order",
 			"useRenderCells": false,
 			"blendMode": "normal",
+			"zElevation": 0,
+			"global": false
+		},
+		{
+			"name": "FakeLights",
+			"overriden": 0,
+			"subLayers": [],
+			"instances": [],
+			"sid": 455676111691514,
+			"effectTypes": [],
+			"isInitiallyVisible": false,
+			"isInitiallyInteractive": false,
+			"isHTMLElementsLayer": false,
+			"color": [
+				1,
+				1,
+				1,
+				1
+			],
+			"backgroundColor": [
+				0,
+				0,
+				0,
+				1
+			],
+			"isTransparent": false,
+			"parallaxX": 0,
+			"parallaxY": 0,
+			"scaleRate": 1,
+			"forceOwnTexture": false,
+			"renderingMode": "2d",
+			"drawOrder": "z-order",
+			"useRenderCells": false,
+			"blendMode": "source-atop",
 			"zElevation": 0,
 			"global": false
 		},
@@ -1162,7 +1196,7 @@
 						"x": 10,
 						"y": 104,
 						"width": 306,
-						"height": 152,
+						"height": 128,
 						"originX": 0,
 						"originY": 0,
 						"color": [
@@ -1263,9 +1297,9 @@
 					"locked": false,
 					"world": {
 						"x": 10,
-						"y": 64,
+						"y": 52,
 						"width": 620,
-						"height": 40,
+						"height": 36,
 						"originX": 0,
 						"originY": 0,
 						"color": [
@@ -1368,7 +1402,7 @@
 						"x": 324,
 						"y": 104,
 						"width": 306,
-						"height": 152,
+						"height": 128,
 						"originX": 0,
 						"originY": 0,
 						"color": [
@@ -1469,7 +1503,110 @@
 					"locked": false,
 					"world": {
 						"x": 10,
-						"y": 256,
+						"y": 232,
+						"width": 620,
+						"height": 40,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"angle": 0,
+						"zElevation": 0
+					}
+				},
+				{
+					"type": "UI_TextSF",
+					"properties": {
+						"text": "Press R / back on gamepad to exit",
+						"enable-bbcode": true,
+						"character-width": 30,
+						"character-height": 30,
+						"character-set": " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZÍÉÁŰŐÚÖÜÓ[\\]^_`abcdefghijklmnopqrstuvwxyzíéáűőúöüó{|}~Ä«»Ł",
+						"spacing-data": "[[12,\" \"],[24,\"!\\\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZÍÉÁÚÓÚÖÜÓ[\\]^_`abcdefghijklmnopqrstuvwxyzíéáúóúöüó{|}~Ä«»\"],[15,\"Ł\"]]",
+						"scale": 0.5,
+						"character-spacing": 0,
+						"line-height": 5,
+						"horizontal-alignment": "center",
+						"vertical-alignment": "center",
+						"wrapping": "word",
+						"initially-visible": true,
+						"origin": "top-left",
+						"read-aloud": false
+					},
+					"uid": 98,
+					"sid": 232116250277259,
+					"tags": "",
+					"instanceVariables": {
+						"role": "",
+						"paramNumber": 0,
+						"paramString": ""
+					},
+					"behaviors": {
+						"Anchor": {
+							"properties": {
+								"left-edge": "none",
+								"top-edge": "none",
+								"right-edge": "none",
+								"bottom-edge": "none",
+								"enabled": false
+							}
+						},
+						"Sine": {
+							"properties": {
+								"movement": "horizontal",
+								"wave": "sine",
+								"period": 4,
+								"period-random": 0,
+								"period-offset": 0,
+								"period-offset-random": 0,
+								"magnitude": 50,
+								"magnitude-random": 0,
+								"enabled": false,
+								"live-preview": false
+							}
+						}
+					},
+					"sceneGraphData": {
+						"parent-uid": null,
+						"uid": 98,
+						"flags": {
+							"x": true,
+							"y": true,
+							"z": true,
+							"w": true,
+							"h": true,
+							"a": true,
+							"o": false,
+							"v": false,
+							"d": true,
+							"sm": "normal"
+						},
+						"preview": {
+							"transformX": 0,
+							"transformY": 0,
+							"transformZElevation": 0,
+							"transformW": 0,
+							"transformH": 0,
+							"transformA": 0,
+							"transformSX": 0,
+							"transformSY": 0,
+							"transformO": 0,
+							"previewSceneGraph": false
+						}
+					},
+					"instanceFolderItem": {
+						"sid": 232116250277259,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 10,
+						"y": 272,
 						"width": 620,
 						"height": 40,
 						"originX": 0,

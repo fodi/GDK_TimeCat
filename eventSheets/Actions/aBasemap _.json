@@ -269,10 +269,6 @@
 									"text": "Spawn decorations"
 								},
 								{
-									"eventType": "comment",
-									"text": "todo re-enable after decoration assets are imported"
-								},
-								{
 									"eventType": "block",
 									"conditions": [
 										{

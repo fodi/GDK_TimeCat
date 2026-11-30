@@ -25,6 +25,19 @@
 					"actions": [
 						{
 							"type": "comment",
+							"text": "Set collision cell size"
+						},
+						{
+							"id": "set-collision-cell-size",
+							"objectClass": "System",
+							"sid": 360234662719916,
+							"parameters": {
+								"width": "C_Level_Grid_Size",
+								"height": "C_Level_Grid_Size"
+							}
+						},
+						{
+							"type": "comment",
 							"text": "Apply rules (within hardcoded limits)"
 						},
 						{
@@ -473,10 +486,6 @@
 								}
 							],
 							"sid": 222155649119255
-						},
-						{
-							"eventType": "comment",
-							"text": "todo showexit/restart button"
 						},
 						{
 							"eventType": "block",

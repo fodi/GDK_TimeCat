@@ -281,6 +281,31 @@
 								}
 							],
 							"sid": 646897417735211
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "pick-children",
+									"objectClass": "fTile",
+									"sid": 466781356586142,
+									"parameters": {
+										"child": "TileOutline",
+										"which": "own"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation-frame",
+									"objectClass": "TileOutline",
+									"sid": 258202084666140,
+									"parameters": {
+										"frame-number": "fTile.AnimationFrame"
+									}
+								}
+							],
+							"sid": 853820486667253
 						}
 					]
 				}
@@ -708,25 +733,6 @@
 								"instance-variable": "pairPart",
 								"value": "pairPart"
 							}
-						},
-						{
-							"id": "set-effect-enabled",
-							"objectClass": "fTile",
-							"sid": 395435552861451,
-							"parameters": {
-								"mode": "enable",
-								"effect": "EFFECT_Tile_Outline"
-							}
-						},
-						{
-							"id": "set-effect-parameter",
-							"objectClass": "fTile",
-							"sid": 525620567106968,
-							"parameters": {
-								"effect": "EFFECT_Tile_Outline",
-								"parameter-index": "0",
-								"value": "Player.colorInteger"
-							}
 						}
 					],
 					"sid": 710655910111384,
@@ -781,6 +787,39 @@
 								}
 							],
 							"sid": 823748167407604
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "pick-children",
+									"objectClass": "fTile",
+									"sid": 924912749934509,
+									"parameters": {
+										"child": "TileOutline",
+										"which": "own"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-default-color",
+									"objectClass": "TileOutline",
+									"sid": 928523149576171,
+									"parameters": {
+										"color": "Player.colorInteger"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "TileOutline",
+									"sid": 707809487599293,
+									"parameters": {
+										"visibility": "visible"
+									}
+								}
+							],
+							"sid": 764032906528739
 						}
 					]
 				}
@@ -847,15 +886,6 @@
 								"instance-variable": "pairPart",
 								"value": "0"
 							}
-						},
-						{
-							"id": "set-effect-enabled",
-							"objectClass": "fTile",
-							"sid": 412925672932136,
-							"parameters": {
-								"mode": "disable",
-								"effect": "EFFECT_Tile_Outline"
-							}
 						}
 					],
 					"sid": 816532705994817
@@ -902,6 +932,31 @@
 						}
 					],
 					"sid": 590462676628338
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "pick-children",
+							"objectClass": "fTile",
+							"sid": 827261890253998,
+							"parameters": {
+								"child": "TileOutline",
+								"which": "own"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-visible",
+							"objectClass": "TileOutline",
+							"sid": 101031043078179,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 109093440987436
 				}
 			]
 		},
@@ -951,7 +1006,7 @@
 						{
 							"id": "set-animation",
 							"objectClass": "fTile",
-							"sid": 125946783659131,
+							"sid": 751964602377098,
 							"parameters": {
 								"animation": "ANIM_TILE_Disabled",
 								"from": "beginning"
@@ -972,44 +1027,6 @@
 							"parameters": {
 								"instance-variable": "playerId",
 								"value": "NOTHING"
-							}
-						},
-						{
-							"id": "set-effect-parameter",
-							"objectClass": "fTile",
-							"sid": 891750249555192,
-							"disabled": true,
-							"parameters": {
-								"effect": "EFFECT_Tile_Outline",
-								"parameter-index": "1",
-								"value": "1"
-							}
-						},
-						{
-							"id": "set-effect-parameter",
-							"objectClass": "fTile",
-							"sid": 633672616006826,
-							"parameters": {
-								"effect": "EFFECT_Tile_Outline",
-								"parameter-index": "4",
-								"value": "40"
-							}
-						},
-						{
-							"id": "tween-value",
-							"objectClass": "fTile",
-							"sid": 250694587748216,
-							"behaviorType": "Tween",
-							"parameters": {
-								"tags": "TWEEN_Tile_Outline_FadeOut",
-								"start-value": "100",
-								"end-value": "0",
-								"time": "1",
-								"ease": "default",
-								"destroy-on-complete": "no",
-								"loop": "no",
-								"ping-pong": "no",
-								"repeat-count": "1"
 							}
 						}
 					],
@@ -1073,6 +1090,40 @@
 						}
 					],
 					"sid": 323371826168423
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "pick-children",
+							"objectClass": "fTile",
+							"sid": 331395052254974,
+							"parameters": {
+								"child": "TileOutline",
+								"which": "own"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "tween-one-property",
+							"objectClass": "TileOutline",
+							"sid": 945870117938172,
+							"behaviorType": "Tween",
+							"parameters": {
+								"tags": "\"\"",
+								"property": "offsetOpacity",
+								"end-value": "50",
+								"time": "1",
+								"ease": "default",
+								"destroy-on-complete": "no",
+								"loop": "no",
+								"ping-pong": "no",
+								"repeat-count": "1"
+							}
+						}
+					],
+					"sid": 406329397174001
 				}
 			]
 		}
